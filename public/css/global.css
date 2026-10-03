@@ -55,8 +55,8 @@ body {
   height: 52px;
   width: auto;
   object-fit: contain;
-  mix-blend-mode: multiply;
-  filter: grayscale(1) contrast(10) brightness(0) invert(1);
+  /* Render the teal WIND mark as solid white on the dark sidebar */
+  filter: brightness(0) invert(1);
   display: block;
 }
 

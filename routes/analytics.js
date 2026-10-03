@@ -32,7 +32,7 @@ router.get('/summary', requireAuth, (req, res) => {
   const leaveDays   = thisMonth.filter(d => d.status === 'leave').length;
 
   const leaveBalance = {
-    annual: 21 - myLeaves.filter(l => l.type === 'annual' && l.status === 'approved').reduce((s, l) => s + l.days, 0),
+    annual: 21 - myLeaves.filter(l => l.type === 'annual' && l.status === 'approved' && !l.excludeFromBalance).reduce((s, l) => s + l.days, 0),
     sick:   30
   };
 

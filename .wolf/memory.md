@@ -291,3 +291,68 @@ User asked for a logo more related to the name. Compared 8 bootstrap-icons in th
 | 14:49 | Session end: 7 writes across 5 files (login.html, server.js, render.yaml, shot.js, shot2.js) | 7 reads | ~14749 tok |
 | 15:55 | Session end: 7 writes across 5 files (login.html, server.js, render.yaml, shot.js, shot2.js) | 7 reads | ~14749 tok |
 | 15:55 | Session end: 7 writes across 5 files (login.html, server.js, render.yaml, shot.js, shot2.js) | 7 reads | ~14749 tok |
+| 19:03 | Session end: 7 writes across 5 files (login.html, server.js, render.yaml, shot.js, shot2.js) | 7 reads | ~14749 tok |
+
+## Session: 2026-09-24 14:47
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+
+## Session: 2026-09-24 14:48
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+
+## Session: 2026-09-24 14:49
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+
+## Session: 2026-09-24 14:53
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+| 14:56 | Edited views/services.html | "https://oic-vbcs-infosyso" → "https://oic-vbcs-sb-int3-" | ~51 |
+| 14:56 | Edited views/services.html | expanded (+12 lines) | ~343 |
+| 14:56 | Edited views/services.html | 2→2 lines | ~25 |
+
+## 2026-09-24T11:58:11Z — services.html AI Use Cases tab
+- Updated Sales Portal URL to Jeddah Oracle instance
+- Updated Document Evaluator to doceval-8362469192e8.herokuapp.com
+- Added Signature Verifier (signatureeval-3fecdb31d0b7) and Empowering Pharma (medical-main-0e6a431902a8) cards
+- Bumped AI Use Cases tab count 14 -> 16
+| 14:58 | Session end: 3 writes across 1 files (services.html) | 1 reads | ~7660 tok |
+| 15:04 | Session end: 3 writes across 1 files (services.html) | 3 reads | ~13352 tok |
+| 15:08 | Edited routes/leave-assistant.js | inline fix | ~32 |
+| 15:08 | Edited routes/analytics.js | inline fix | ~41 |
+| 15:08 | Edited public/js/leaves.js | inline fix | ~40 |
+| 15:08 | Edited public/js/wfh.js | inline fix | ~27 |
+| 15:08 | Edited routes/customize.js | 3→5 lines | ~104 |
+| 15:08 | Edited routes/customize.js | added 1 condition(s) | ~253 |
+| 15:08 | Edited views/customize.html | expanded (+18 lines) | ~357 |
+| 15:08 | Edited public/js/customize.js | 2→3 lines | ~57 |
+| 15:09 | Edited public/js/customize.js | added error handling | ~307 |
+
+## 2026-09-24T12:13:55Z — Reset Demo Balances (customize page)
+- Added "Demo Data" card + "Reset Balances" button to views/customize.html
+- New endpoint POST /api/customize/reset-balances (routes/customize.js): flags every leaves.json + wfh.json record with excludeFromBalance:true. Keeps all requests AND tasks; only zeroes the counters.
+- Leave balance is COMPUTED (not stored) from records in 4 places, all updated to skip excludeFromBalance: routes/leave-assistant.js getLeaveBalance, routes/analytics.js leaveBalance, public/js/leaves.js updateBalance, public/js/wfh.js updateBalance (WFH cap = 8/month)
+- New requests submitted after a reset lack the flag so they count normally until next reset
+- NOTE: real data/users.json has 3 users; sara password is wind2020$$ (NOT demo123 as CLAUDE.md claims). App runs on PORT=4044 per .env.
+| 15:14 | Session end: 12 writes across 7 files (services.html, leave-assistant.js, analytics.js, leaves.js, wfh.js) | 7 reads | ~32084 tok |
+| 15:20 | Created ../../../../../../private/tmp/claude-501/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/056b9555-9f1b-422a-b5e3-24981df4f217/scratchpad/trim.js | — | ~1593 |
+| 15:26 | Edited public/css/global.css | 8→8 lines | ~56 |
+| 15:26 | Edited views/login.html | 12→7 lines | ~85 |
+| 15:30 | Edited teams-app/public/css/global.css | 6→6 lines | ~31 |
+
+## 2026-09-24T12:41:57Z — Replace WIND|SBM logo with WIND mark + remove Powered-by-Oracle
+- New WIND mark assets: source public/assets/1.png (teal) and 2.png (white) were large portrait PNGs; trimmed to bounding box via a pure-node zlib PNG cropper (scratchpad/trim.js)
+- public/assets/logo.png + logo-default.png = trimmed TEAL mark. Used by sidebar (whitened by CSS filter) AND topbar (teal on white) across all ~28 pages via shared references -> single swap, no per-page logo edits
+- public/css/global.css .sidebar-logo filter changed from "grayscale(1) contrast(10) brightness(0) invert(1)" + mix-blend-mode:multiply  ->  just "brightness(0) invert(1)" (multiply made a transparent-bg logo invisible on teal). Same fix in teams-app/public/css/global.css
+- New asset public/assets/wind-white.png (trimmed white mark) used by login.html top bar (dark bg, no filter)
+- login.html: swapped wind-sbm-white.png -> wind-white.png (alt WIND); removed the .itb-right Powered-by-Oracle block
+- Removed topbar Powered-by-Oracle badge from all 25 view pages (kept empty <div class="topbar-right">)
+- pwa-icon.png was already the WIND teal mark; teams-app/public/assets/logo.png also updated
+- Old unused assets left in place (wind-sbm-white.png, oracle-*.png, powered-*.png) - unreferenced, not deleted
+- Verified live in browser on :4044 (home = white sidebar mark + teal topbar mark + no oracle; login = white mark on sky, teal mark on card, no oracle)
+| 15:42 | Session end: 16 writes across 10 files (services.html, leave-assistant.js, analytics.js, leaves.js, wfh.js) | 14 reads | ~47004 tok |

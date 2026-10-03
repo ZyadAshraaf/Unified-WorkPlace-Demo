@@ -11,7 +11,8 @@
     "submittedAt": "2026-03-05T08:00:00.000Z",
     "reviewedBy": "u002",
     "reviewedAt": "2026-03-06T09:15:00.000Z",
-    "reviewNote": "Approved. Please be available on Slack during core hours."
+    "reviewNote": "Approved. Please be available on Slack during core hours.",
+    "excludeFromBalance": true
   },
   {
     "id": "W002",
@@ -25,7 +26,8 @@
     "submittedAt": "2026-03-14T10:30:00.000Z",
     "reviewedBy": "u003",
     "reviewedAt": "2026-03-15T08:45:00.000Z",
-    "reviewNote": ""
+    "reviewNote": "",
+    "excludeFromBalance": true
   },
   {
     "id": "W003",
@@ -39,7 +41,8 @@
     "submittedAt": "2026-03-18T11:00:00.000Z",
     "reviewedBy": "u002",
     "reviewedAt": "2026-03-19T10:00:00.000Z",
-    "reviewNote": "Rejected — team meeting scheduled on 24th requiring in-person attendance."
+    "reviewNote": "Rejected — team meeting scheduled on 24th requiring in-person attendance.",
+    "excludeFromBalance": true
   },
   {
     "id": "W005",
@@ -53,7 +56,8 @@
     "submittedAt": "2026-04-02T14:00:00.000Z",
     "reviewedBy": null,
     "reviewedAt": null,
-    "reviewNote": ""
+    "reviewNote": "",
+    "excludeFromBalance": true
   },
   {
     "id": "W006",
@@ -67,7 +71,8 @@
     "submittedAt": "2026-04-02T15:30:00.000Z",
     "reviewedBy": null,
     "reviewedAt": null,
-    "reviewNote": ""
+    "reviewNote": "",
+    "excludeFromBalance": true
   },
   {
     "id": "W008",
@@ -81,7 +86,8 @@
     "submittedAt": "2026-04-02T16:00:00.000Z",
     "reviewedBy": null,
     "reviewedAt": null,
-    "reviewNote": ""
+    "reviewNote": "",
+    "excludeFromBalance": true
   },
   {
     "id": "WD7CDD379",
@@ -95,7 +101,8 @@
     "submittedAt": "2026-04-14T03:50:41.224Z",
     "reviewedBy": null,
     "reviewedAt": null,
-    "reviewNote": ""
+    "reviewNote": "",
+    "excludeFromBalance": true
   },
   {
     "id": "W6ABBDB2A",
@@ -109,7 +116,8 @@
     "submittedAt": "2026-04-17T09:46:42.638Z",
     "reviewedBy": "u001",
     "reviewedAt": "2026-04-17T09:46:53.066Z",
-    "reviewNote": ""
+    "reviewNote": "",
+    "excludeFromBalance": true
   },
   {
     "id": "W9F5A31A3",
@@ -123,7 +131,8 @@
     "submittedAt": "2026-04-17T10:03:15.245Z",
     "reviewedBy": "u001",
     "reviewedAt": "2026-04-19T15:27:24.214Z",
-    "reviewNote": ""
+    "reviewNote": "",
+    "excludeFromBalance": true
   },
   {
     "id": "WEABC8D2A",
@@ -137,6 +146,7 @@
     "submittedAt": "2026-08-26T11:49:48.784Z",
     "reviewedBy": null,
     "reviewedAt": null,
-    "reviewNote": ""
+    "reviewNote": "",
+    "excludeFromBalance": true
   }
 ]

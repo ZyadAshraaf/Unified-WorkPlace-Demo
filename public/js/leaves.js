@@ -19,7 +19,7 @@ async function loadLeaves() {
 
 function updateBalance() {
   const user      = Layout.user;
-  const myApproved = allLeaves.filter(l => l.userId === user.id && l.type === 'annual' && l.status === 'approved');
+  const myApproved = allLeaves.filter(l => l.userId === user.id && l.type === 'annual' && l.status === 'approved' && !l.excludeFromBalance);
   const usedDays   = myApproved.reduce((s, l) => s + (l.days || 0), 0);
   const total      = 21;
   const remaining  = total - usedDays;

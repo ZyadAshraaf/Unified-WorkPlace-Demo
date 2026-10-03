@@ -58,7 +58,7 @@ body {
   height: 32px;
   width: auto;
   object-fit: contain;
-  filter: grayscale(1) contrast(10) brightness(0) invert(1);
+  filter: brightness(0) invert(1);
 }
 
 .sidebar-app-name {

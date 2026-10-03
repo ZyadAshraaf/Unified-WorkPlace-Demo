@@ -228,7 +228,7 @@
     <header class="topbar">
       <button class="topbar-toggle" id="sidebarToggle"><i class="bi bi-list"></i></button>
       <img src="/unifiedwp/assets/logo.png" alt="Logo" class="topbar-logo" id="topbarLogo">
-      <div class="topbar-right"><img src="/unifiedwp/assets/powered-by-oracle.png" alt="Powered by Oracle" class="topbar-oracle-badge"></div>
+      <div class="topbar-right"></div>
       </header>
 
     <main class="content">
@@ -336,6 +336,24 @@
             <button class="btn btn-outline-secondary" id="btnReset">
               <i class="bi bi-arrow-counterclockwise me-2"></i>Reset to Defaults
             </button>
+          </div>
+
+          <!-- ── Demo Data ──────────────────────────────────────── -->
+          <div class="card mt-4">
+            <div class="card-header">
+              <span><i class="bi bi-database-gear text-primary me-2"></i>Demo Data</span>
+            </div>
+            <div class="card-body">
+              <div class="fw-600 mb-1">Reset Leave &amp; WFH Balances</div>
+              <div class="fs-sm text-muted mb-3">
+                Resets every user's annual-leave and work-from-home counters back to full,
+                without deleting any existing requests or approval tasks. Use this between demos
+                when balances have been drawn down by repeated sample requests.
+              </div>
+              <button class="btn btn-outline-danger" id="btnResetBalances">
+                <i class="bi bi-arrow-repeat me-2"></i>Reset Balances
+              </button>
+            </div>
           </div>
         </div>
 

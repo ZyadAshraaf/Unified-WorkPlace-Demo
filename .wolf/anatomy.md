@@ -1,7 +1,11 @@
 # anatomy.md
 
-> Auto-maintained by OpenWolf. Last scanned: 2026-08-26T14:47:32.191Z
-> Files: 192 tracked | Anatomy hits: 0 | Misses: 0
+> Auto-maintained by OpenWolf. Last scanned: 2026-09-24T12:30:22.761Z
+> Files: 193 tracked | Anatomy hits: 0 | Misses: 0
+
+## ../../../../../../private/tmp/claude-501/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/056b9555-9f1b-422a-b5e3-24981df4f217/scratchpad/
+
+- `trim.js` — Pure-Node PNG trim: decode -> find content bbox -> crop -> re-encode. (~1593 tok)
 
 ## ../../../../../../private/tmp/claude-501/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/ee264ee7-ff44-44a0-bd0b-463c17cb834c/scratchpad/
 
@@ -90,7 +94,7 @@
 ## public/css/
 
 - `ems.css` — Styles: 95 rules (~9880 tok)
-- `global.css` — Styles: 73 rules (~6418 tok)
+- `global.css` — Styles: 72 rules (~6422 tok)
 - `pages.css` — Styles: 57 rules (~2277 tok)
 - `variables.css` — Styles: 58 vars (~979 tok)
 
@@ -100,7 +104,7 @@
 - `api.js` — API routes: GET, PUT (4 endpoints) (~3702 tok)
 - `appraisal.js` — API routes: GET (1 endpoints) (~8703 tok)
 - `attendance.js` — API routes: GET (2 endpoints) (~1234 tok)
-- `customize.js` — API routes: GET, PUT, POST (3 endpoints) (~3415 tok)
+- `customize.js` — API routes: GET, PUT, POST (3 endpoints) (~3632 tok)
 - `directory.js` — API routes: GET (2 endpoints) (~1574 tok)
 - `doc-chat.js` — DOCEVAL_BASE: dePost, startLoadingStepCycle, stopLoadingStepCycle + 11 more (~3610 tok)
 - `goals.js` — API routes: GET, POST, PUT (3 endpoints) (~1747 tok)
@@ -108,7 +112,7 @@
 - `invoice-matcher.js` — INVOICE_API_URL: setRequestDate, isFormValid, validateEmailField + 11 more (~7491 tok)
 - `landing.js` — API routes: GET (5 endpoints) (~1755 tok)
 - `leave-assistant.js` — API routes: GET, POST (2 endpoints) (~2159 tok)
-- `leaves.js` — API routes: GET, POST, PUT (3 endpoints) (~5815 tok)
+- `leaves.js` — API routes: GET, POST, PUT (3 endpoints) (~5705 tok)
 - `material-requisitions.js` — API routes: GET (2 endpoints) (~4581 tok)
 - `policy.js` — API routes: GET, POST (2 endpoints) (~1288 tok)
 - `proposal-eval.js` — DOCEVAL_BASE: saveSession, loadSession, clearSession + 16 more (~8442 tok)
@@ -117,7 +121,7 @@
 - `resume-eval.js` — API routes: GET (1 endpoints) (~7542 tok)
 - `tasks.js` — API routes: GET (4 endpoints) (~16984 tok)
 - `travel.js` — API routes: GET (3 endpoints) (~9614 tok)
-- `wfh.js` — API routes: GET, POST, PUT (3 endpoints) (~2944 tok)
+- `wfh.js` — API routes: GET, POST, PUT (3 endpoints) (~2880 tok)
 
 ## public/js/ems/
 
@@ -149,11 +153,11 @@
 
 ## routes/
 
-- `analytics.js` — API routes: GET (5 endpoints) (~1168 tok)
+- `analytics.js` — API routes: GET (5 endpoints) (~1144 tok)
 - `appraisal.js` — API routes: GET, PUT, POST, DELETE (14 endpoints) (~3426 tok)
 - `attendance.js` — API routes: GET (3 endpoints) (~590 tok)
 - `auth.js` — API routes: POST, GET (3 endpoints) (~369 tok)
-- `customize.js` — API routes: GET, PUT, POST (4 endpoints) (~690 tok)
+- `customize.js` — API routes: GET, PUT, POST (5 endpoints) (~974 tok)
 - `directory.js` — API routes: GET (2 endpoints) (~460 tok)
 - `doceval.js` — express: sendToUpstream (~985 tok)
 - `finance.js` — API routes: GET (6 endpoints) (~446 tok)
@@ -161,7 +165,7 @@
 - `helpdesk.js` — API routes: GET, POST, PUT (4 endpoints) (~1811 tok)
 - `hr-chat.js` — API routes: POST (1 endpoints) (~806 tok)
 - `invoices.js` — API routes: GET, POST, PUT (5 endpoints) (~3280 tok)
-- `leave-assistant.js` — express: getHelpdeskTickets, getLeaveBalance, workingDays + 5 more (~5002 tok)
+- `leave-assistant.js` — express: getHelpdeskTickets, getLeaveBalance, workingDays + 5 more (~5009 tok)
 - `leaves.js` — API routes: GET, POST, PUT (4 endpoints) (~1891 tok)
 - `material-requisitions.js` — API routes: GET, POST, PUT (6 endpoints) (~2106 tok)
 - `news.js` — API routes: GET, PUT (3 endpoints) (~442 tok)
@@ -211,7 +215,7 @@
 
 ## teams-app/public/css/
 
-- `global.css` — Styles: 68 rules (~4772 tok)
+- `global.css` — Styles: 72 rules (~4578 tok)
 - `variables.css` — Styles: 57 vars (~998 tok)
 
 ## teams-app/public/js/
@@ -249,7 +253,7 @@
 - `analytics.html` — Analytics — Unified Workspace (~6866 tok)
 - `appraisal.html` — Performance — Unified Workspace (~10628 tok)
 - `attendance.html` — Attendance — Unified Workspace (~3346 tok)
-- `customize.html` — Customize — Unified Workspace (~5315 tok)
+- `customize.html` — Customize — Unified Workspace (~5250 tok)
 - `directory.html` — Directory — Unified Workspace (~2689 tok)
 - `doc-chat.html` — Knowledge Assistant — Unified Workspace (~7861 tok)
 - `erp-dialogue.html` — ERP Dialogue — Unified Workspace (~4864 tok)
@@ -259,14 +263,14 @@
 - `landing.html` — Home — Unified Workspace (~15538 tok)
 - `leave-assistant.html` — My Assistant — Unified Workspace (~5498 tok)
 - `leaves.html` — Leave Requests — Unified Workspace (~6048 tok)
-- `login.html` — Sign In — Unified Workspace (~6731 tok)
+- `login.html` — Sign In — Unified Workspace (~6683 tok)
 - `material-requisitions.html` — Material Requisitions — Unified Workspace (~6770 tok)
 - `policy.html` — Policy AI — Unified Workspace (~3468 tok)
 - `proposal-eval.html` — Proposal Evaluator — Unified Workspace (~10831 tok)
 - `purchase-orders.html` — Purchase Orders — Unified Workspace (~6786 tok)
 - `quick-services.html` — Quick Services — Unified Workspace (~5776 tok)
 - `resume-eval.html` — Talent Assessor — Unified Workspace (~10518 tok)
-- `services.html` — Service Catalog — Unified Workspace (~7211 tok)
+- `services.html` — Service Catalog — Unified Workspace (~7093 tok)
 - `tasks.html` — My Tasks — Unified Workspace (~6907 tok)
 - `travel.html` — Business Travel — Unified Workspace (~7972 tok)
 - `voice-agent.html` — Voice Agent — Unified Workspace (~5270 tok)

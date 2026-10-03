@@ -53,7 +53,7 @@ function getHelpdeskTickets(userId) {
 function getLeaveBalance(userId) {
   const leaves = readLeaves();
   const year   = new Date().getFullYear();
-  const mine   = leaves.filter(l => l.userId === userId && l.status !== 'rejected');
+  const mine   = leaves.filter(l => l.userId === userId && l.status !== 'rejected' && !l.excludeFromBalance);
 
   const usedAnnual = mine
     .filter(l => l.type === 'annual' && new Date(l.startDate).getFullYear() === year)

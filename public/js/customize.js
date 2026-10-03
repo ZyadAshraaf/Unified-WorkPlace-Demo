@@ -53,6 +53,7 @@
   const sidebarLogo    = document.getElementById('sidebarLogo');
   const btnSaveAll     = document.getElementById('btnSaveAll');
   const btnReset       = document.getElementById('btnReset');
+  const btnResetBalances = document.getElementById('btnResetBalances');
 
   // Preview elements
   const previewSidebar    = document.getElementById('previewSidebar');
@@ -295,6 +296,31 @@
     } catch (err) {
       UI.toast(err.message || 'Reset failed.', 'danger');
       this.disabled = false;
+    }
+  });
+
+  // ── Reset Demo Balances ──────────────────────────────────────────────────
+  btnResetBalances.addEventListener('click', async function () {
+    const confirmed = await UI.confirm(
+      'Reset leave & WFH balances?',
+      'Every user\'s annual-leave and work-from-home counters go back to full. Existing requests and approval tasks are kept — only the used-day counts are reset.',
+      'Reset Balances',
+      'danger'
+    );
+    if (!confirmed) return;
+
+    this.disabled = true;
+    const original = this.innerHTML;
+    this.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Resetting…';
+    try {
+      const res = await API.post('/api/customize/reset-balances', {});
+      if (!res.success) throw new Error(res.message || 'Reset failed');
+      UI.toast('Balances reset to full.', 'success');
+    } catch (err) {
+      UI.toast(err.message || 'Reset failed.', 'danger');
+    } finally {
+      this.disabled = false;
+      this.innerHTML = original;
     }
   });
 

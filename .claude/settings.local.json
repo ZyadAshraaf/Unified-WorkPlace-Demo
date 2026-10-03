@@ -325,7 +325,9 @@
       "Bash(cat)",
       "Bash(rm -f __TRACKED_VAR__/icons.html __TRACKED_VAR__/icons.png __TRACKED_VAR__/shot8.js)",
       "Bash(sed -i '' 's/bi-columns-gap icon/bi-diagram-3-fill icon \\(flowchart = workflow\\)/' .wolf/memory.md)",
-      "Bash(git commit -q -m ' *)"
+      "Bash(git commit -q -m ' *)",
+      "Bash(git fetch *)",
+      "Bash(lsof -nP -iTCP -sTCP:LISTEN)"
     ]
   }
 }

@@ -6,6 +6,8 @@ const path    = require('path');
 const settingsPath    = path.join(__dirname, '../data/settings.json');
 const logoPath        = path.join(__dirname, '../public/assets/logo.png');
 const logoDefaultPath = path.join(__dirname, '../public/assets/logo-default.png');
+const leavesPath      = path.join(__dirname, '../data/leaves.json');
+const wfhPath         = path.join(__dirname, '../data/wfh.json');
 
 const readSettings  = () => JSON.parse(fs.readFileSync(settingsPath, 'utf8'));
 const writeSettings = d  => fs.writeFileSync(settingsPath, JSON.stringify(d, null, 2));
@@ -62,6 +64,28 @@ router.post('/reset', requireAuth, (req, res) => {
   }
 
   res.json({ success: true, settings: defaults });
+});
+
+// POST /api/customize/reset-balances — reset demo counters (annual leave taken, WFH days used)
+// WITHOUT deleting any requests or tasks. Flags all existing leave/WFH records so they no
+// longer count against balances; new requests created after this still count normally.
+router.post('/reset-balances', requireAuth, (req, res) => {
+  const flagFile = (file) => {
+    if (!fs.existsSync(file)) return 0;
+    const records = JSON.parse(fs.readFileSync(file, 'utf8'));
+    records.forEach(r => { r.excludeFromBalance = true; });
+    fs.writeFileSync(file, JSON.stringify(records, null, 2));
+    return records.length;
+  };
+
+  const leaves = flagFile(leavesPath);
+  const wfh    = flagFile(wfhPath);
+
+  res.json({
+    success: true,
+    message: 'Leave and WFH balances reset to full. All requests and tasks were kept.',
+    counts: { leaves, wfh }
+  });
 });
 
 module.exports = router;

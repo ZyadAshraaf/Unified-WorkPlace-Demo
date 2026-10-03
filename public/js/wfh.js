@@ -25,7 +25,7 @@ function updateBalance() {
   const year    = now.getFullYear();
 
   const myApproved = allWfh.filter(w => {
-    if (w.userId !== user.id || w.status !== 'approved') return false;
+    if (w.userId !== user.id || w.status !== 'approved' || w.excludeFromBalance) return false;
     const d = new Date(w.startDate);
     return d.getMonth() === month && d.getFullYear() === year;
   });
