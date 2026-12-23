@@ -1,11 +1,16 @@
 # anatomy.md
 
-> Auto-maintained by OpenWolf. Last scanned: 2026-09-24T12:30:22.761Z
-> Files: 193 tracked | Anatomy hits: 0 | Misses: 0
+> Auto-maintained by OpenWolf. Last scanned: 2026-12-16T15:59:20.139Z
+> Files: 206 tracked | Anatomy hits: 0 | Misses: 0
 
 ## ../../../../../../private/tmp/claude-501/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/056b9555-9f1b-422a-b5e3-24981df4f217/scratchpad/
 
 - `trim.js` — Pure-Node PNG trim: decode -> find content bbox -> crop -> re-encode. (~1593 tok)
+
+## ../../../../../../private/tmp/claude-501/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/0bb15d75-d662-4a20-bedd-8d1dcff6176f/scratchpad/
+
+- `task-mock.html` (~1412 tok)
+- `ts-design-options.html` (~3326 tok)
 
 ## ../../../../../../private/tmp/claude-501/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/ee264ee7-ff44-44a0-bd0b-463c17cb834c/scratchpad/
 
@@ -19,8 +24,10 @@
 
 ## ../../../../.claude/projects/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/memory/
 
+- `groq-key-invalid.md` (~228 tok)
 - `invoice-validator-api-schema.md` (~458 tok)
-- `MEMORY.md` (~42 tok)
+- `MEMORY.md` (~110 tok)
+- `timesheet-validator-module.md` (~672 tok)
 
 ## ../../../tmp/claude-0/-home-user-Unified-WorkPlace-Demo/6dd0c9e1-69a0-5368-9a52-d3c23d0f8b5d/scratchpad/
 
@@ -31,6 +38,7 @@
 
 - `.DS_Store` (~2732 tok)
 - `.gitignore` — Git ignore rules (~15 tok)
+- `AI_ENDPOINTS.txt` (~1304 tok)
 - `APPROVAL_WORKFLOWS.md` — Approval Workflows (~1127 tok)
 - `CLAUDE.md` — OpenWolf (~6576 tok)
 - `cloudflared.log` (~89282 tok)
@@ -39,7 +47,7 @@
 - `package.json` — Node.js package manifest (~166 tok)
 - `README.md` — Project documentation (~8350 tok)
 - `render.yaml` — Render.com Blueprint — free deploy of the Unified Workspace demo. (~208 tok)
-- `server.js` — API routes: GET (14 endpoints) (~2947 tok)
+- `server.js` — API routes: GET (14 endpoints) (~2976 tok)
 - `start-tunnel.ps1` (~136 tok)
 - `test-server.log` (~0 tok)
 
@@ -77,7 +85,7 @@
 - `settings.json` (~41 tok)
 - `tasks.json` (~13480 tok)
 - `travel.json` (~3072 tok)
-- `users.json` (~299 tok)
+- `users.json` (~1080 tok)
 - `vendors.json` (~463 tok)
 - `wfh.json` (~1088 tok)
 
@@ -119,7 +127,8 @@
 - `purchase-orders.js` — API routes: GET (2 endpoints) (~4873 tok)
 - `quick-services.js` — API routes: GET, POST (4 endpoints) (~3739 tok)
 - `resume-eval.js` — API routes: GET (1 endpoints) (~7542 tok)
-- `tasks.js` — API routes: GET (4 endpoints) (~16984 tok)
+- `tasks.js` — API routes: GET (4 endpoints) (~17840 tok)
+- `timesheet-validator.js` — TS: ringSvg, initClient, addFiles + 10 more (~12341 tok)
 - `travel.js` — API routes: GET (3 endpoints) (~9614 tok)
 - `wfh.js` — API routes: GET, POST, PUT (3 endpoints) (~2880 tok)
 
@@ -172,6 +181,7 @@
 - `policy.js` — API routes: GET, POST (2 endpoints) (~632 tok)
 - `purchase-orders.js` — API routes: GET, POST, PUT (6 endpoints) (~2012 tok)
 - `tasks.js` — API routes: GET, POST, PUT, DELETE (9 endpoints) (~1929 tok)
+- `timesheets.js` — API routes: GET, POST (7 endpoints) (~8460 tok)
 - `travel.js` — express: seededRand, generateFlights (~5934 tok)
 - `wfh.js` — API routes: GET, POST, PUT (4 endpoints) (~1525 tok)
 
@@ -186,6 +196,12 @@
 - `metadata.js` — API routes: GET, POST, PUT, DELETE (5 endpoints) (~910 tok)
 - `signatures.js` — API routes: GET, POST, DELETE (3 endpoints) (~518 tok)
 - `users.js` — API routes: GET (1 endpoints) (~431 tok)
+
+## scripts/
+
+- `seed-timesheets.js` — fs: rng, makeName, makeIqama + 4 more (~6107 tok)
+- `test-extraction.js` — Declares fs (~1002 tok)
+- `validate-customer-files.js` — fs: rawExpected (~1387 tok)
 
 ## teams-app-tasks/
 
@@ -246,7 +262,9 @@
 
 ## utils/
 
+- `arabicShape.js` — FORMS: shapeRun, shapeArabic (~1767 tok)
 - `teamsNotify.js` — Microsoft Teams Activity Feed Notification Helper (~2102 tok)
+- `timesheetEngine.js` — fs: parseFile, pdfText, gridToText + 10 more (~9760 tok)
 
 ## views/
 
@@ -263,7 +281,7 @@
 - `landing.html` — Home — Unified Workspace (~15538 tok)
 - `leave-assistant.html` — My Assistant — Unified Workspace (~5498 tok)
 - `leaves.html` — Leave Requests — Unified Workspace (~6048 tok)
-- `login.html` — Sign In — Unified Workspace (~6683 tok)
+- `login.html` — Sign In — Unified Workspace (~6937 tok)
 - `material-requisitions.html` — Material Requisitions — Unified Workspace (~6770 tok)
 - `policy.html` — Policy AI — Unified Workspace (~3468 tok)
 - `proposal-eval.html` — Proposal Evaluator — Unified Workspace (~10831 tok)
@@ -272,6 +290,7 @@
 - `resume-eval.html` — Talent Assessor — Unified Workspace (~10518 tok)
 - `services.html` — Service Catalog — Unified Workspace (~7093 tok)
 - `tasks.html` — My Tasks — Unified Workspace (~6907 tok)
+- `timesheet-validator.html` — Timesheet Validator — Unified Workspace (~12388 tok)
 - `travel.html` — Business Travel — Unified Workspace (~7972 tok)
 - `voice-agent.html` — Voice Agent — Unified Workspace (~5270 tok)
 - `wfh.html` — Work From Home — Unified Workspace (~5739 tok)

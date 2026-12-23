@@ -1,0 +1,186 @@
+[
+  {
+    "id": "CL-HOSP",
+    "name": "Al Shifa Medical Center",
+    "type": "hospital",
+    "sites": [
+      {
+        "id": "S1",
+        "name": "Main Hospital — Riyadh"
+      },
+      {
+        "id": "S2",
+        "name": "Olaya Clinic"
+      }
+    ],
+    "standardDailyHours": 8,
+    "maxDailyHours": 12,
+    "monthlyOtCap": 40,
+    "workingDays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "currency": "SAR"
+  },
+  {
+    "id": "CL-CONT",
+    "name": "Rawasi Construction Co.",
+    "type": "contractor",
+    "sites": [
+      {
+        "id": "S1",
+        "name": "Project Site A — NEOM"
+      }
+    ],
+    "standardDailyHours": 10,
+    "maxDailyHours": 12,
+    "monthlyOtCap": 60,
+    "workingDays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "currency": "SAR"
+  },
+  {
+    "id": "CL-FACT",
+    "name": "Masani Industrial Factory",
+    "type": "factory",
+    "sites": [
+      {
+        "id": "S1",
+        "name": "Plant 1 — Dammam 2nd Industrial City"
+      }
+    ],
+    "standardDailyHours": 10,
+    "maxDailyHours": 12,
+    "monthlyOtCap": 50,
+    "workingDays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "currency": "SAR"
+  },
+  {
+    "id": "CL-HOTL",
+    "name": "Qasr Al Diyafa Hotel",
+    "type": "hotel",
+    "sites": [
+      {
+        "id": "S1",
+        "name": "Jeddah Corniche"
+      },
+      {
+        "id": "S2",
+        "name": "Makkah Branch"
+      }
+    ],
+    "standardDailyHours": 9,
+    "maxDailyHours": 12,
+    "monthlyOtCap": 30,
+    "workingDays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "currency": "SAR"
+  },
+  {
+    "id": "CL-C1",
+    "name": "Client 1",
+    "type": "manpower",
+    "sites": [
+      {
+        "id": "S1",
+        "name": "Saudi Arabia"
+      }
+    ],
+    "standardDailyHours": 8,
+    "maxDailyHours": 12,
+    "monthlyOtCap": 100,
+    "workingDays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "currency": "SAR"
+  },
+  {
+    "id": "CL-C2",
+    "name": "Client 2",
+    "type": "manpower",
+    "sites": [
+      {
+        "id": "S1",
+        "name": "Saudi Arabia"
+      }
+    ],
+    "standardDailyHours": 8,
+    "maxDailyHours": 12,
+    "monthlyOtCap": 100,
+    "workingDays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "currency": "SAR"
+  },
+  {
+    "id": "CL-C3",
+    "name": "Client 3",
+    "type": "manpower",
+    "sites": [
+      {
+        "id": "S1",
+        "name": "Saudi Arabia"
+      }
+    ],
+    "standardDailyHours": 8,
+    "maxDailyHours": 12,
+    "monthlyOtCap": 100,
+    "workingDays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "currency": "SAR"
+  },
+  {
+    "id": "CL-C4",
+    "name": "Client 4",
+    "type": "manpower",
+    "sites": [
+      {
+        "id": "S1",
+        "name": "Saudi Arabia"
+      }
+    ],
+    "standardDailyHours": 8,
+    "maxDailyHours": 12,
+    "monthlyOtCap": 100,
+    "workingDays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "currency": "SAR"
+  }
+]

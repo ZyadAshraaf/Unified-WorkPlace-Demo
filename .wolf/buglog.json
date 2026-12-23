@@ -864,6 +864,823 @@
       "related_bugs": [],
       "occurrences": 1,
       "last_seen": "2026-09-24T12:26:17.305Z"
+    },
+    {
+      "id": "bug-055",
+      "timestamp": "2026-12-13T21:58:41.840Z",
+      "error_message": "Missing import: ./routes/timesheets",
+      "file": "server.js",
+      "root_cause": "Module(s) not imported: ./routes/timesheets",
+      "fix": "Added import(s) for ./routes/timesheets",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-13T21:58:41.840Z"
+    },
+    {
+      "id": "bug-056",
+      "timestamp": "2026-12-13T22:56:35.577Z",
+      "error_message": "Wrong reference: div should be button",
+      "file": "views/timesheet-validator.html",
+      "root_cause": "Used \"div\" instead of \"button\"",
+      "fix": "Changed div → button",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "html"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-13T22:56:35.577Z"
+    },
+    {
+      "id": "bug-057",
+      "timestamp": "2026-12-13T22:56:41.269Z",
+      "error_message": "Null/undefined access in ",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-13T22:56:41.269Z"
+    },
+    {
+      "id": "bug-058",
+      "timestamp": "2026-12-14T09:30:41.032Z",
+      "error_message": "Wrong reference: div should be button",
+      "file": "views/timesheet-validator.html",
+      "root_cause": "Used \"div\" instead of \"button\"",
+      "fix": "Changed div → button",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "html"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T09:30:41.032Z"
+    },
+    {
+      "id": "bug-059",
+      "timestamp": "2026-12-14T09:33:14.689Z",
+      "error_message": "Significant refactor of ",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "52 lines replaced/restructured",
+      "fix": "Rewrote 120→191 lines (52 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T09:33:14.689Z"
+    },
+    {
+      "id": "bug-060",
+      "timestamp": "2026-12-14T09:33:36.676Z",
+      "error_message": "Null/undefined access in ",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T09:33:36.676Z"
+    },
+    {
+      "id": "bug-061",
+      "timestamp": "2026-12-14T09:41:10.013Z",
+      "error_message": "Incorrect value in code",
+      "file": "views/timesheet-validator.html",
+      "root_cause": "Had \"width:30px\"",
+      "fix": "Changed to \"width:56px\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "html"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T09:41:10.013Z"
+    },
+    {
+      "id": "bug-062",
+      "timestamp": "2026-12-14T09:41:22.747Z",
+      "error_message": "Wrong return value",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "Was returning: `<span class=\"pill ${cls}\">${label}</span>`;",
+      "fix": "Now returns: `<span class=\"pill ${cls}\"><span class=\"pdot\"></sp",
+      "tags": [
+        "auto-detected",
+        "return-value",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T09:41:22.747Z"
+    },
+    {
+      "id": "bug-063",
+      "timestamp": "2026-12-14T09:41:49.785Z",
+      "error_message": "Null/undefined access in ",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T09:41:49.785Z"
+    },
+    {
+      "id": "bug-064",
+      "timestamp": "2026-12-14T09:42:25.216Z",
+      "error_message": "Incorrect value in code",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "Had \">Under Review</span>'",
+      "fix": "Changed to \"><span class=\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T09:42:25.216Z"
+    },
+    {
+      "id": "bug-065",
+      "timestamp": "2026-12-14T09:45:58.808Z",
+      "error_message": "Significant refactor of ",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "2 lines replaced/restructured",
+      "fix": "Rewrote 8→12 lines (2 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T09:45:58.808Z"
+    },
+    {
+      "id": "bug-066",
+      "timestamp": "2026-12-14T10:06:07.924Z",
+      "error_message": "Significant refactor of ",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "3 lines replaced/restructured",
+      "fix": "Rewrote 5→10 lines (3 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T10:06:07.924Z"
+    },
+    {
+      "id": "bug-067",
+      "timestamp": "2026-12-14T10:34:35.189Z",
+      "error_message": "Wrong operator: === should be ||",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "Used \"===\" instead of \"||\"",
+      "fix": "Changed operator === → ||",
+      "tags": [
+        "auto-detected",
+        "operator-fix",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T10:34:35.189Z"
+    },
+    {
+      "id": "bug-068",
+      "timestamp": "2026-12-14T10:35:25.395Z",
+      "error_message": "Significant refactor of ",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "21 lines replaced/restructured",
+      "fix": "Rewrote 37→28 lines (21 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T10:35:25.395Z"
+    },
+    {
+      "id": "bug-069",
+      "timestamp": "2026-12-14T10:35:54.638Z",
+      "error_message": "Incorrect value in code",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "Had \"st-ic c-teal\"",
+      "fix": "Changed to \"cring-wrap\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T10:35:54.638Z"
+    },
+    {
+      "id": "bug-070",
+      "timestamp": "2026-12-14T10:46:34.847Z",
+      "error_message": "Null/undefined access in ",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T10:46:34.847Z"
+    },
+    {
+      "id": "bug-071",
+      "timestamp": "2026-12-14T10:47:38.885Z",
+      "error_message": "Missing await",
+      "file": "views/timesheet-validator.html",
+      "root_cause": "Async call without await — returned Promise instead of value",
+      "fix": "Added await to async call",
+      "tags": [
+        "auto-detected",
+        "async-fix",
+        "html"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T10:47:38.885Z"
+    },
+    {
+      "id": "bug-072",
+      "timestamp": "2026-12-14T10:52:18.474Z",
+      "error_message": "Significant refactor of ",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "4 lines replaced/restructured",
+      "fix": "Rewrote 5→17 lines (4 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T10:52:18.474Z"
+    },
+    {
+      "id": "bug-073",
+      "timestamp": "2026-12-14T10:52:27.442Z",
+      "error_message": "Wrong return value",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "Was returning: `<tr class=\"row-clickable\" data-id=\"${s.id}\">",
+      "fix": "Now returns: `<tr class=\"row-clickable qrow st-${stcls}\" data-i",
+      "tags": [
+        "auto-detected",
+        "return-value",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T10:52:27.442Z"
+    },
+    {
+      "id": "bug-074",
+      "timestamp": "2026-12-14T12:31:36.835Z",
+      "error_message": "Significant refactor of ",
+      "file": "routes/timesheets.js",
+      "root_cause": "6 lines replaced/restructured",
+      "fix": "Rewrote 20→40 lines (6 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T12:31:36.835Z"
+    },
+    {
+      "id": "bug-075",
+      "timestamp": "2026-12-14T12:32:06.946Z",
+      "error_message": "Wrong reference: div should be a",
+      "file": "views/timesheet-validator.html",
+      "root_cause": "Used \"div\" instead of \"a\"",
+      "fix": "Changed div → a",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "html"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-12-14T12:32:15.475Z"
+    },
+    {
+      "id": "bug-076",
+      "timestamp": "2026-12-14T12:42:35.530Z",
+      "error_message": "Incorrect value in code",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "Had \"Download unified Excel\"",
+      "fix": "Changed to \"Download Standardized Timesheet\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T12:42:35.530Z"
+    },
+    {
+      "id": "bug-077",
+      "timestamp": "2026-12-14T12:42:43.146Z",
+      "error_message": "Incorrect value in code",
+      "file": "views/timesheet-validator.html",
+      "root_cause": "Had \"Download unified Excel\"",
+      "fix": "Changed to \"Download Standardized Timesheet\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "html"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T12:42:43.146Z"
+    },
+    {
+      "id": "bug-078",
+      "timestamp": "2026-12-14T13:01:11.662Z",
+      "error_message": "Missing guard clause",
+      "file": "routes/timesheets.js",
+      "root_cause": "No early return/throw for edge case: sub.payrollTaskId",
+      "fix": "Added guard clause: if (sub.payrollTaskId)",
+      "tags": [
+        "auto-detected",
+        "guard-clause",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T13:01:11.662Z"
+    },
+    {
+      "id": "bug-079",
+      "timestamp": "2026-12-14T13:01:44.547Z",
+      "error_message": "Incorrect value in code",
+      "file": "views/timesheet-validator.html",
+      "root_cause": "Had \"bi bi-check2-circle me-2\"",
+      "fix": "Changed to \"bi bi-cash-stack me-2\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "html"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T13:01:44.547Z"
+    },
+    {
+      "id": "bug-080",
+      "timestamp": "2026-12-15T11:41:26.285Z",
+      "error_message": "Null/undefined access in ",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-15T11:41:26.285Z"
+    },
+    {
+      "id": "bug-081",
+      "timestamp": "2026-12-15T11:41:39.472Z",
+      "error_message": "Wrong reference: contentText should be pdfRawText",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "Used \"contentText\" instead of \"pdfRawText\"",
+      "fix": "Changed contentText → pdfRawText",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-15T11:41:39.472Z"
+    },
+    {
+      "id": "bug-082",
+      "timestamp": "2026-12-15T11:43:39.363Z",
+      "error_message": "Significant refactor of ",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "10 lines replaced/restructured",
+      "fix": "Rewrote 26→50 lines (10 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-15T11:43:39.363Z"
+    },
+    {
+      "id": "bug-083",
+      "timestamp": "2026-12-15T11:45:23.779Z",
+      "error_message": "Missing error handling in function",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "Code path had no error handling — exceptions would propagate uncaught",
+      "fix": "Added try/catch block",
+      "tags": [
+        "auto-detected",
+        "error-handling",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-15T11:45:23.779Z"
+    },
+    {
+      "id": "bug-084",
+      "timestamp": "2026-12-15T11:47:06.536Z",
+      "error_message": "Missing guard clause",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "No early return/throw for edge case: idWho < 0 && idName < 0",
+      "fix": "Added guard clause: if (idWho < 0 && idName < 0)",
+      "tags": [
+        "auto-detected",
+        "guard-clause",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-15T11:47:06.536Z"
+    },
+    {
+      "id": "bug-085",
+      "timestamp": "2026-12-15T11:50:09.517Z",
+      "error_message": "Significant refactor of ",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "4 lines replaced/restructured",
+      "fix": "Rewrote 9→17 lines (4 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-15T11:50:09.517Z"
+    },
+    {
+      "id": "bug-086",
+      "timestamp": "2026-12-15T11:52:03.990Z",
+      "error_message": "Significant refactor of ",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "3 lines replaced/restructured",
+      "fix": "Rewrote 11→19 lines (3 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-15T11:52:03.990Z"
+    },
+    {
+      "id": "bug-087",
+      "timestamp": "2026-12-15T14:04:41.730Z",
+      "error_message": "Significant refactor of ",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "4 lines replaced/restructured",
+      "fix": "Rewrote 13→17 lines (4 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-15T14:04:41.730Z"
+    },
+    {
+      "id": "bug-088",
+      "timestamp": "2026-12-15T14:04:58.326Z",
+      "error_message": "Incorrect value in code",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "Had '), is.date].filter(Boolean).map(esc).join('",
+      "fix": "Changed to ') : '",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-15T14:04:58.326Z"
+    },
+    {
+      "id": "bug-089",
+      "timestamp": "2026-12-15T14:17:59.314Z",
+      "error_message": "Incorrect value in code",
+      "file": "routes/timesheets.js",
+      "root_cause": "Had 'uuid'",
+      "fix": "Changed to 'exceljs'",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-15T14:17:59.314Z"
+    },
+    {
+      "id": "bug-090",
+      "timestamp": "2026-12-15T14:18:54.010Z",
+      "error_message": "Missing await",
+      "file": "routes/timesheets.js",
+      "root_cause": "Async call without await — returned Promise instead of value",
+      "fix": "Added await to async call",
+      "tags": [
+        "auto-detected",
+        "async-fix",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-15T14:18:54.010Z"
+    },
+    {
+      "id": "bug-091",
+      "timestamp": "2026-12-15T14:53:08.882Z",
+      "error_message": "Significant refactor of ",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "12 lines replaced/restructured",
+      "fix": "Rewrote 25→33 lines (12 removed) | Also: const workers = result.summaryRows.length;; const reg = result.summaryRows.reduce((s, r) => s ",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-12-15T14:55:08.784Z"
+    },
+    {
+      "id": "bug-092",
+      "timestamp": "2026-12-15T14:54:41.120Z",
+      "error_message": "Wrong return value",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "Was returning: { ...s, name: s.nameEn || s.nameAr || '', _conf };",
+      "fix": "Now returns: { ...s, regularUnit: 'hours', name: s.nameEn || s.",
+      "tags": [
+        "auto-detected",
+        "return-value",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-15T14:54:41.120Z"
+    },
+    {
+      "id": "bug-093",
+      "timestamp": "2026-12-15T14:55:34.774Z",
+      "error_message": "Null/undefined access in ",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-15T14:55:34.774Z"
+    },
+    {
+      "id": "bug-094",
+      "timestamp": "2026-12-15T14:55:53.230Z",
+      "error_message": "Null/undefined access in ",
+      "file": "routes/timesheets.js",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check) | Also: let r = 5; const tot = { d: 0, reg: 0, ot: 0, ab: 0, lv: 0 }; if (row.daysWorked != null) hasDays = true;",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-12-15T14:58:48.222Z"
+    },
+    {
+      "id": "bug-095",
+      "timestamp": "2026-12-15T15:11:54.844Z",
+      "error_message": "Significant refactor of ",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "6 lines replaced/restructured",
+      "fix": "Rewrote 10→10 lines (6 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-15T15:11:54.844Z"
+    },
+    {
+      "id": "bug-096",
+      "timestamp": "2026-12-16T15:22:01.543Z",
+      "error_message": "Significant refactor of ",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "2 lines replaced/restructured",
+      "fix": "Rewrote 3→3 lines (2 removed) | Also: // Offline fallback: guess columns from header key; const find = re => { const i = H.findIndex(h => re",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-12-16T15:22:26.479Z"
+    },
+    {
+      "id": "bug-097",
+      "timestamp": "2026-12-16T15:30:20.431Z",
+      "error_message": "Wrong return value",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "Was returning: Object.values(byWorker).map(s => ({ ...s, regularH",
+      "fix": "Now returns: Object.values(byWorker).map(s => ({ ...s, absenceU",
+      "tags": [
+        "auto-detected",
+        "return-value",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-12-16T15:30:30.339Z"
+    },
+    {
+      "id": "bug-098",
+      "timestamp": "2026-12-16T15:36:28.544Z",
+      "error_message": "Null/undefined access in ",
+      "file": "routes/timesheets.js",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-16T15:36:28.544Z"
+    },
+    {
+      "id": "bug-099",
+      "timestamp": "2026-12-16T15:36:59.832Z",
+      "error_message": "Significant refactor of ",
+      "file": "public/js/tasks.js",
+      "root_cause": "3 lines replaced/restructured",
+      "fix": "Rewrote 11→13 lines (3 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-16T15:36:59.832Z"
+    },
+    {
+      "id": "bug-100",
+      "timestamp": "2026-12-16T15:45:06.430Z",
+      "error_message": "Timesheet Validator: hours-based absence/leave mislabeled as days (e.g. 40 \"days\" absent)",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "applyMapping divided hours-based absence/leave by std-day and emitted no unit, so Client 2 source hours (40h absent, 248h vacation) showed as impossible day counts.",
+      "fix": "Preserve native unit: absUnit/lvUnit derived from which columns matched; no /std conversion; emit absenceUnit/leaveUnit on summary rows; prompt + guessColumns map absence/leave to the Hours variant when the sheet is hours-based; UI column header and Excel export reflect the unit; task popup KPI/table adapt to days-vs-hours.",
+      "tags": [
+        "timesheet-validator",
+        "native-unit",
+        "ai-extraction",
+        "correctness"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-16T15:45:06.432Z"
+    },
+    {
+      "id": "bug-101",
+      "timestamp": "2026-12-16T15:56:06.671Z",
+      "error_message": "Null/undefined access in ",
+      "file": "utils/timesheetEngine.js",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-16T15:56:06.671Z"
+    },
+    {
+      "id": "bug-102",
+      "timestamp": "2026-12-16T15:56:21.076Z",
+      "error_message": "Significant refactor of ",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "3 lines replaced/restructured",
+      "fix": "Rewrote 9→14 lines (3 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-16T15:56:21.076Z"
+    },
+    {
+      "id": "bug-103",
+      "timestamp": "2026-12-16T15:56:40.900Z",
+      "error_message": "Incorrect value in code",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "Had \" ${date ? `",
+      "fix": "Changed to \" data-val=\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-16T15:56:40.900Z"
+    },
+    {
+      "id": "bug-104",
+      "timestamp": "2026-12-16T15:56:45.022Z",
+      "error_message": "Null/undefined access in ",
+      "file": "public/js/timesheet-validator.js",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-16T15:56:45.022Z"
+    },
+    {
+      "id": "bug-105",
+      "timestamp": "2026-12-16T15:57:16.135Z",
+      "error_message": "Null/undefined access in ",
+      "file": "routes/timesheets.js",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "js"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-16T15:57:16.135Z"
     }
   ]
 }

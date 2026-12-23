@@ -1,0 +1,2081 @@
+{
+  "file": "factory-timesheet.pdf",
+  "clientId": "CL-FACT",
+  "site": "S1",
+  "period": "2026-11",
+  "format": "PDF — English headers, P/A marks",
+  "matchHints": [
+    "factory",
+    "masani"
+  ],
+  "standardDailyHours": 10,
+  "summaryRows": [
+    {
+      "workerKey": "2980132769",
+      "employeeNo": "FAC-1001",
+      "iqama": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi",
+      "nameAr": "محمد العتيبي",
+      "site": "S1",
+      "daysWorked": 20,
+      "regularHours": 200,
+      "otHours": 0,
+      "absenceDays": 2,
+      "leaveDays": 0,
+      "rowIndex": 0,
+      "duplicate": false,
+      "unknown": false
+    },
+    {
+      "workerKey": "2431790710",
+      "employeeNo": "FAC-1002",
+      "iqama": "2431790710",
+      "nameEn": "Bandar Al-Anazi",
+      "nameAr": "بندر العنزي",
+      "site": "S1",
+      "daysWorked": 19,
+      "regularHours": 190,
+      "otHours": 0,
+      "absenceDays": 3,
+      "leaveDays": 0,
+      "rowIndex": 1,
+      "duplicate": false,
+      "unknown": false
+    },
+    {
+      "workerKey": "2547218919",
+      "employeeNo": "FAC-1003",
+      "iqama": "2547218919",
+      "nameEn": "Saad Al-Qahtani",
+      "nameAr": "سعد القحطاني",
+      "site": "S1",
+      "daysWorked": 22,
+      "regularHours": 220,
+      "otHours": 0,
+      "absenceDays": 0,
+      "leaveDays": 0,
+      "rowIndex": 2,
+      "duplicate": false,
+      "unknown": false
+    },
+    {
+      "workerKey": "2234940400",
+      "employeeNo": "FAC-1004",
+      "iqama": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani",
+      "nameAr": "أحمد الزهراني",
+      "site": "S1",
+      "daysWorked": 21,
+      "regularHours": 210,
+      "otHours": 0,
+      "absenceDays": 1,
+      "leaveDays": 0,
+      "rowIndex": 3,
+      "duplicate": false,
+      "unknown": false
+    },
+    {
+      "workerKey": "2657669968",
+      "employeeNo": "FAC-1005",
+      "iqama": "2657669968",
+      "nameEn": "Nasser Al-Juhani",
+      "nameAr": "ناصر الجهني",
+      "site": "S1",
+      "daysWorked": 18,
+      "regularHours": 180,
+      "otHours": 0,
+      "absenceDays": 4,
+      "leaveDays": 0,
+      "rowIndex": 4,
+      "duplicate": false,
+      "unknown": false
+    },
+    {
+      "workerKey": "2165746600",
+      "employeeNo": "FAC-1006",
+      "iqama": "2165746600",
+      "nameEn": "Mohammed Al-Shammari",
+      "nameAr": "محمد الشمري",
+      "site": "S1",
+      "daysWorked": 21,
+      "regularHours": 210,
+      "otHours": 0,
+      "absenceDays": 1,
+      "leaveDays": 0,
+      "rowIndex": 5,
+      "duplicate": false,
+      "unknown": false
+    },
+    {
+      "workerKey": "2547218919",
+      "employeeNo": "FAC-1003",
+      "iqama": "2547218919",
+      "nameEn": "Saad Al-Qahtani",
+      "nameAr": "سعد القحطاني",
+      "site": "S1",
+      "daysWorked": 21,
+      "regularHours": 210,
+      "otHours": 0,
+      "absenceDays": 1,
+      "leaveDays": 0,
+      "rowIndex": 6,
+      "duplicate": true,
+      "unknown": false
+    },
+    {
+      "workerKey": "2471442270",
+      "employeeNo": "FAC-9999",
+      "iqama": "2471442270",
+      "nameEn": "Kamal Al-Faisal",
+      "site": "S1",
+      "daysWorked": 21,
+      "regularHours": 210,
+      "otHours": 0,
+      "absenceDays": 1,
+      "leaveDays": 0,
+      "rowIndex": 7,
+      "duplicate": false,
+      "unknown": true
+    }
+  ],
+  "dailyRows": [
+    {
+      "date": "2026-11-01",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-02",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-03",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-04",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-05",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-06",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-07",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-08",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-10",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-13",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-14",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-15",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-16",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-17",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-18",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-19",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-21",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-22",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-23",
+      "status": "Absent",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-24",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-25",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-26",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-27",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-28",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "Absent",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2980132769",
+      "nameEn": "Mohammed Al-Otaibi"
+    },
+    {
+      "date": "2026-11-01",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-02",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-03",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-04",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-05",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-06",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-07",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-08",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-10",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-13",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-14",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-15",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-16",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-17",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-18",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-19",
+      "status": "Absent",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-21",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-22",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-23",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-24",
+      "status": "Absent",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-25",
+      "status": "Absent",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-26",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-27",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-28",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2431790710",
+      "nameEn": "Bandar Al-Anazi"
+    },
+    {
+      "date": "2026-11-01",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-02",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-03",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-04",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-05",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-06",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-07",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-08",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-10",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-13",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-14",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-15",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-16",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-17",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-18",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-19",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-21",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-22",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-23",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-24",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-25",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-26",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-27",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-28",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-01",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-02",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-03",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-04",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-05",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-06",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-07",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-08",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-10",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-13",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-14",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-15",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-16",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-17",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-18",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-19",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-21",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-22",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-23",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-24",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-25",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-26",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-27",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-28",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "Absent",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2234940400",
+      "nameEn": "Ahmed Al-Zahrani"
+    },
+    {
+      "date": "2026-11-01",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-02",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-03",
+      "status": "Absent",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-04",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-05",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-06",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-07",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-08",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "Absent",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-10",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "Absent",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-13",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-14",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-15",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-16",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-17",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-18",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-19",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-21",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-22",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-23",
+      "status": "Absent",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-24",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-25",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-26",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-27",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-28",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2657669968",
+      "nameEn": "Nasser Al-Juhani"
+    },
+    {
+      "date": "2026-11-01",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-02",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-03",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-04",
+      "status": "Absent",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-05",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-06",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-07",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-08",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-10",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-13",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-14",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-15",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-16",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-17",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-18",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-19",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-21",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-22",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-23",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-24",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-25",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-26",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-27",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-28",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2165746600",
+      "nameEn": "Mohammed Al-Shammari"
+    },
+    {
+      "date": "2026-11-01",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-02",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-03",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-04",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-05",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-06",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-07",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-08",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-10",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-13",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-14",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-15",
+      "status": "Absent",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-16",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-17",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-18",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-19",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-21",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-22",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-23",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-24",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-25",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-26",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-27",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-28",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2547218919",
+      "nameEn": "Saad Al-Qahtani"
+    },
+    {
+      "date": "2026-11-01",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-02",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-03",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-04",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-05",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-06",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-07",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-08",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-10",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-13",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-14",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-15",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-16",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-17",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-18",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-19",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-21",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-22",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-23",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-24",
+      "status": "Absent",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-25",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-26",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-27",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-28",
+      "status": "Off",
+      "regularHours": 0,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "Present",
+      "regularHours": 10,
+      "otHours": 0,
+      "workerKey": "2471442270",
+      "nameEn": "Kamal Al-Faisal"
+    }
+  ],
+  "uncertain": [
+    {
+      "workerKey": "2657669968",
+      "field": "nameEn"
+    }
+  ],
+  "expectedIssues": [
+    {
+      "rule": "unknown_worker",
+      "workerKey": "2471442270",
+      "detail": "Worker not assigned to this client in master data"
+    },
+    {
+      "rule": "duplicate_worker",
+      "workerKey": "2547218919",
+      "detail": "Same worker appears twice in the sheet"
+    }
+  ]
+}

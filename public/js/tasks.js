@@ -376,6 +376,9 @@ async function openDetail(id) {
   } else if (isTravelApproval) {
     const r = await API.get(`/api/travel/${t.metadata.travelId}`);
     if (r?.success) requestDetailsHtml = buildTravelDetails(r.travel);
+  } else if (t.metadata?.kind === 'payroll' && t.metadata.timesheetSubmissionId) {
+    const r = await API.get(`/api/timesheets/submissions/${t.metadata.timesheetSubmissionId}`);
+    if (r?.success) requestDetailsHtml = buildTimesheetDetails(r.submission) + `<div class="mb-3 p-3 rounded" style="background:var(--color-surface);border:1px solid var(--color-border)">${t.description || ''}</div>`;
   }
 
   const comments = t.comments.map(c => `
@@ -515,6 +518,39 @@ function buildLeaveCustomFields(cf, type) {
   if (type === 'hajj')      return f('Departure City', cf.departureCity) + f('Pilgrim Reg. No.', cf.pilgrimRegNo);
   if (type === 'exam')      return f('Exam Date', UI.formatDate(cf.examDate)) + f('Course', cf.courseName) + f('Institution', cf.institutionName);
   return '';
+}
+
+// ── Standardized timesheet details (payroll handoff task) ───
+function buildTimesheetDetails(sub) {
+  const daysBased = (sub.summaryRows[0] || {}).regularUnit === 'days';
+  const reg  = +sub.summaryRows.reduce((a, r) => a + (r.regularHours || 0), 0).toFixed(1);
+  const days = +sub.summaryRows.reduce((a, r) => a + (r.daysWorked || 0), 0).toFixed(1);
+  const ot   = +sub.summaryRows.reduce((a, r) => a + (r.otHours || 0), 0).toFixed(1);
+  const [y, m] = sub.period.split('-');
+  const period = new Date(y, m - 1, 1).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+  const fields =
+    detailField('Client', sub.clientName) +
+    detailField('Site', sub.site) +
+    detailField('Period', period) +
+    detailField('Workers', sub.summaryRows.length) +
+    (daysBased ? detailField('Days Worked', days) : detailField('Regular Hours', reg)) +
+    detailField('OT Hours', ot);
+  const th = txt => `<th style="text-align:${txt === 'Worker' || txt === 'Worker ID' ? 'left' : 'center'};padding:8px 10px;font-size:10px;text-transform:uppercase;letter-spacing:.4px;color:var(--color-text-muted)">${txt}</th>`;
+  const td = (v, c) => `<td style="padding:6px 10px;border-top:1px solid var(--color-border-light);text-align:${c ? 'center' : 'left'}${c === 'mono' ? ';font-family:SFMono-Regular,Consolas,monospace;font-size:11.5px' : ''}">${v}</td>`;
+  const regTd = r => daysBased ? td(r.daysWorked, true) : td(r.regularHours, true);
+  const rows = sub.summaryRows.map(r =>
+    `<tr>${td(escapeHtml(r.name || r.nameEn || r.nameAr || r.workerKey))}${td(escapeHtml(r.workerKey), 'mono')}${regTd(r)}${td(r.otHours, true)}</tr>`).join('');
+  const table = `
+    <div style="margin-top:12px;border:1px solid var(--color-border);border-radius:12px;overflow:hidden">
+      <div style="max-height:260px;overflow:auto"><table style="width:100%;border-collapse:collapse;font-size:12.5px">
+        <thead><tr style="background:var(--color-surface);position:sticky;top:0">${th('Worker')}${th('Worker ID')}${th(daysBased ? 'Days' : 'Reg Hrs')}${th('OT')}</tr></thead>
+        <tbody>${rows}</tbody>
+      </table></div>
+    </div>
+    <div class="mt-3">
+      <a href="/unifiedwp/api/timesheets/submissions/${sub.id}/export" download style="display:inline-flex;align-items:center;gap:7px;background:var(--color-success);color:#fff;border-radius:9px;padding:8px 15px;font-size:12.5px;font-weight:700;text-decoration:none"><i class="bi bi-file-earmark-excel"></i>Download Standardized Timesheet</a>
+    </div>`;
+  return detailSection('Standardized Timesheet — ' + escapeHtml(sub.clientName), fields, table);
 }
 
 function buildWfhDetails(w) {

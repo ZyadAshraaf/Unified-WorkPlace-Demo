@@ -1,0 +1,116 @@
+===========================================================================
+UNIFIED WORKPLACE DEMO - EXTERNAL AI ENDPOINTS (FULL LINKS) BY USE CASE
+===========================================================================
+
+There are 3 external AI backends: Groq, DocEval (Heroku), Invoice Matching (Heroku).
+
+
+---------------------------------------------------------------------------
+1. GROQ  (LLM chat - model: openai/gpt-oss-120b, requires GROQ_API_KEY)
+---------------------------------------------------------------------------
+
+USE CASE: HR Chat (HR policy Q&A)
+   https://api.groq.com/openai/v1/chat/completions
+
+USE CASE: Leave Assistant (conversational leave / WFH / travel submission)
+   https://api.groq.com/openai/v1/chat/completions
+
+
+---------------------------------------------------------------------------
+2. DOCEVAL SERVICE  (Heroku - base: https://doceval-8362469192e8.herokuapp.com)
+   (overridable via DOCEVAL_URL env var)
+---------------------------------------------------------------------------
+
+USE CASE: Document Chat
+   https://doceval-8362469192e8.herokuapp.com/api/general/ingest
+   https://doceval-8362469192e8.herokuapp.com/api/general/query
+
+USE CASE: EMS / CMS Knowledge Chat
+   https://doceval-8362469192e8.herokuapp.com/api/general/ingest
+   https://doceval-8362469192e8.herokuapp.com/api/general/query
+
+USE CASE: Proposal / RFP Evaluation
+   https://doceval-8362469192e8.herokuapp.com/api/rfp/analyze
+
+USE CASE: Resume Evaluation
+   https://doceval-8362469192e8.herokuapp.com/api/hr/contexts
+   https://doceval-8362469192e8.herokuapp.com/api/hr/context/{contextId}/criteria
+   https://doceval-8362469192e8.herokuapp.com/api/hr/generate-criteria
+   https://doceval-8362469192e8.herokuapp.com/api/hr/analyze
+   https://doceval-8362469192e8.herokuapp.com/api/hr/analyze/custom_job_description
+   https://doceval-8362469192e8.herokuapp.com/api/hr/reports/{reportId}/chat
+
+USE CASE: AI Warmup (pre-warms the Heroku dyno on page load)
+   https://doceval-8362469192e8.herokuapp.com/
+
+
+---------------------------------------------------------------------------
+3. INVOICE MATCHING AI  (Heroku - called directly from frontend, not proxied)
+---------------------------------------------------------------------------
+
+USE CASE: Invoice Matcher / Validation
+   https://invoicematchingai-5aef4363adb6.herokuapp.com/api/validate-invoice
+
+
+---------------------------------------------------------------------------
+4. SERVICE CATALOG - AI TAB  (standalone external demo apps)
+   (views/services.html -> "AI" tab; each card opens in a new tab)
+---------------------------------------------------------------------------
+
+USE CASE: Smart Document Chat (general chat + document uploads)
+   https://winduploadai-352744bfe044.herokuapp.com/
+
+USE CASE: Health Assistant (healthcare companion / appointments)
+   https://windhealthaiall-780732eb9ddf.herokuapp.com/
+
+USE CASE: Intelligent ERP Dialogue (chat-to-SQL over ERP data)
+   https://autonomouswindsql-81840125c162.herokuapp.com/
+
+USE CASE: HR Policy Advisor (policy Q&A)
+   https://nahdistream-242a97eaa3ae.herokuapp.com/
+
+USE CASE: HR Self-Service Assistant (conversational self-service requests)
+   https://windleaveai-29db952ad6f1.herokuapp.com/
+
+USE CASE: Banking Assistant (customer support over uploaded docs)
+   https://genai.cibbot.com/cibgenai/
+
+USE CASE: Insurance Assistant (incident reporting w/ location + images)
+   https://windincidentai-aa041d06baaa.herokuapp.com/
+
+USE CASE: Global Quality Process (sensitive-ingredient detection)
+   https://oic-vbcs-infosysoic-vb-frxpd492cljs.builder.eu-frankfurt-1.ocp.oraclecloud.com/ic/builder/rt/WindGlobalQualityApp/live/webApps/windglobalquality/
+
+USE CASE: Sales Portal (sales insights, promo planning, risk)
+   https://oic-vbcs-sb-int3-vb-axp8ksik5rhx.builder.me-jeddah-1.ocp.oraclecloud.com/ic/builder/rt/SalesDashboardApp/live/webApps/salesportal/
+
+USE CASE: Customer Portal (enquiries + refund processing)
+   https://combocustomer-d7f103a4fa54.herokuapp.com/
+
+USE CASE: Document Evaluator (evaluates proposals against criteria)
+   https://doceval-8362469192e8.herokuapp.com/
+
+USE CASE: Signature Verifier (signature authenticity / forgery detection)
+   https://signatureeval-3fecdb31d0b7.herokuapp.com/
+
+USE CASE: Empowering Pharma (pharmaceutical / medical insights)
+   https://medical-main-0e6a431902a8.herokuapp.com/
+
+USE CASE: Speech to Text (transcription + summarization)
+   https://speechtotext-1219a969c377.herokuapp.com/
+
+USE CASE: Leave Request Voice Agent (real-time voice leave booking)
+   https://realtimevoice-d924247b1e11.herokuapp.com/
+
+USE CASE: Loan Calculator (EMI by DTI + loan tips)
+   https://loans-usecase-9a616b688d68.herokuapp.com/
+
+
+===========================================================================
+NOTES
+===========================================================================
+- Groq and DocEval calls are made server-side / via proxy (/unifiedwp/api/doceval-proxy).
+  Invoice Matching is called directly from the browser.
+- NOT real AI (no external calls): Policy chat (local keyword scoring),
+  Voice Agent (browser SpeechRecognition only), ERP Dialogue.
+- {contextId} and {reportId} are runtime placeholders filled in by the app.

@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timesheet Validator — Unified Workspace</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://res.cdn.office.net/teams-js/2.24.0/js/MicrosoftTeams.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/unifiedwp/css/variables.css">
+  <link rel="stylesheet" href="/unifiedwp/theme.css">
+  <link rel="stylesheet" href="/unifiedwp/css/global.css">
+  <script>if(new URLSearchParams(location.search).has('embed'))document.documentElement.classList.add('embed-mode');</script>
+  <link rel="stylesheet" href="/unifiedwp/css/pages.css">
+  <style>
+    /* ── AI Hero (shared language with Invoice Validator) ── */
+    .ai-hero { background: linear-gradient(135deg, var(--color-primary-darker) 0%, var(--color-primary) 55%, var(--color-primary-light) 100%);
+      border-radius: 20px; padding: 30px 34px; color: #fff; margin-bottom: 26px; position: relative; overflow: hidden; }
+    .ai-hero-grid { position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.09) 1px, transparent 0); background-size: 28px 28px; }
+    .ai-hero-glow { position: absolute; right: -60px; top: -60px; width: 320px; height: 320px; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,0.13) 0%, transparent 70%); }
+    .ai-hero-bc { font-size: 12px; color: rgba(255,255,255,0.6); margin-bottom: 14px; position: relative; }
+    .ai-hero-bc span { color: #fff; font-weight: 600; }
+    .ai-hero-body { display: flex; align-items: flex-start; gap: 18px; position: relative; }
+    .ai-hero-icon { width: 64px; height: 64px; border-radius: 18px; flex-shrink: 0; background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.28); display: flex; align-items: center; justify-content: center; font-size: 28px; }
+    .ai-hero-title { font-size: 23px; font-weight: 800; margin-bottom: 5px; letter-spacing: -0.3px; }
+    .ai-hero-sub { font-size: 13.5px; opacity: 0.85; line-height: 1.6; margin-bottom: 14px; max-width: 640px; }
+    .ai-hero-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .ai-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.22); border-radius: 20px; padding: 5px 13px; font-size: 12px; font-weight: 600; }
+
+    .panel { background: #fff; border: 1px solid var(--color-border); border-radius: 18px; overflow: hidden; box-shadow: 0 4px 24px rgba(0,0,0,0.06); margin-bottom: 20px; }
+    .panel-head { display: flex; align-items: center; gap: 14px; padding: 18px 22px; border-bottom: 1px solid var(--color-border-light); }
+    .panel-head-icon { width: 40px; height: 40px; border-radius: 12px; flex-shrink: 0; background: var(--color-primary-faint); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-size: 18px; }
+    .panel-head-title { font-size: 14px; font-weight: 700; color: var(--color-text); }
+    .panel-head-sub { font-size: 12px; color: var(--color-text-muted); }
+    .panel-body { padding: 20px 22px; }
+
+    .btn-ai { background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 60%, var(--color-primary-light) 100%); color: #fff; border: none; border-radius: 12px; padding: 12px 22px; font-size: 14px; font-weight: 700; cursor: pointer; box-shadow: 0 4px 20px rgba(var(--color-primary-rgb), 0.35); transition: all 0.2s; }
+    .btn-ai:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 8px 30px rgba(var(--color-primary-rgb), 0.5); color: #fff; }
+    .btn-ai:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .upload-zone { border: 2px dashed var(--color-border); border-radius: 14px; padding: 28px 20px; text-align: center; cursor: pointer; transition: all 0.25s; background: var(--color-surface); }
+    .upload-zone:hover, .upload-zone.drag-over { border-color: var(--color-primary); background: var(--color-primary-faint); }
+    .upload-zone .upload-icon { font-size: 36px; color: var(--color-primary-lighter); margin-bottom: 8px; display: block; }
+    .upload-zone .upload-title { font-size: 14px; font-weight: 700; color: var(--color-text); }
+    .upload-zone .upload-hint { font-size: 12px; color: var(--color-text-muted); margin: 0; }
+    .upload-zone .upload-hint strong { color: var(--color-primary); }
+
+    /* ── Per-file processing card ── */
+    .fcard { border: 1px solid var(--color-border); border-radius: 14px; padding: 14px 16px; margin-top: 12px; background: #fff; }
+    .fcard-top { display: flex; align-items: center; gap: 10px; }
+    .fcard-ic { font-size: 22px; color: var(--color-primary); flex-shrink: 0; }
+    .fcard-name { font-size: 13px; font-weight: 700; color: var(--color-text); flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .fcard-x { background: none; border: none; color: var(--color-text-muted); cursor: pointer; font-size: 14px; }
+    .fcard-stages { display: flex; gap: 8px; margin-top: 12px; }
+    .stage { flex: 1; display: flex; align-items: center; gap: 7px; padding: 8px 10px; border-radius: 9px; background: var(--color-surface); border: 1px solid var(--color-border-light); font-size: 11.5px; font-weight: 600; color: var(--color-text-muted); }
+    .stage.active { background: var(--color-primary-faint); border-color: var(--color-primary); color: var(--color-primary); }
+    .stage.done { color: var(--color-success); }
+    .stage .spinner-border { width: 12px; height: 12px; border-width: 2px; }
+    .receipt { margin-top: 12px; background: var(--color-success-light); border: 1px solid rgba(0,0,0,0.04); border-radius: 12px; padding: 14px; display: none; }
+    .receipt.show { display: block; }
+    .receipt-grid { display: flex; flex-wrap: wrap; gap: 18px; }
+    .receipt-kv .k { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--color-text-muted); }
+    .receipt-kv .v { font-size: 18px; font-weight: 800; color: var(--color-success); }
+    .bounce { margin-top: 12px; background: var(--color-danger-light); border: 1px solid rgba(0,0,0,0.04); border-radius: 12px; padding: 12px 14px; display: none; font-size: 12.5px; color: #8a1a26; }
+    .bounce.show { display: flex; gap: 10px; align-items: flex-start; }
+    .src-chip { display: inline-flex; align-items: center; gap: 5px; font-size: 10.5px; font-weight: 700; padding: 3px 9px; border-radius: 20px; }
+    .src-chip.ai { background: var(--color-info-light); color: var(--color-info); }
+    .src-chip.fallback { background: var(--color-warning-light); color: #92600A; }
+
+    /* ── Tabs ── */
+    .ts-tabs { display: flex; gap: 6px; margin-bottom: 20px; border-bottom: 1px solid var(--color-border); }
+    .ts-tab { padding: 10px 18px; font-size: 13px; font-weight: 700; color: var(--color-text-muted); cursor: pointer; border: none; background: none; border-bottom: 3px solid transparent; }
+    .ts-tab.active { color: var(--color-primary); border-bottom-color: var(--color-primary); }
+
+    /* ── Tables ── */
+    .ts-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .ts-table th { text-align: left; font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--color-text-muted); padding: 10px 12px; border-bottom: 2px solid var(--color-border); white-space: nowrap; }
+    .ts-table td { padding: 10px 12px; border-bottom: 1px solid var(--color-border-light); color: var(--color-text); }
+    .ts-table tbody tr:hover { background: var(--color-surface); }
+    .row-clickable { cursor: pointer; }
+
+    .pill { font-size: 11px; font-weight: 700; padding: 4px 11px; border-radius: 20px; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+    .pill.submitted { background: var(--color-info-light); color: var(--color-info); }
+    .pill.under_review, .pill.needs { background: var(--color-warning-light); color: #92600A; }
+    .pill.approved { background: var(--color-success-light); color: var(--color-success); }
+    .pill.returned { background: var(--color-danger-light); color: var(--color-danger); }
+    .pill.notsub { background: var(--color-surface-alt); color: var(--color-text-muted); }
+    .pill.green { background: var(--color-success-light); color: var(--color-success); }
+    .conf-bar { display: inline-block; width: 46px; height: 6px; border-radius: 4px; background: var(--color-border-light); overflow: hidden; vertical-align: middle; }
+    .conf-bar > span { display: block; height: 100%; background: var(--color-success); }
+
+    /* ── Split review ── */
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+    @media (max-width: 1100px) { .split { grid-template-columns: 1fr; } }
+    .pane { background: #fff; border: 1px solid var(--color-border); border-radius: 16px; overflow: hidden; box-shadow: 0 4px 24px rgba(0,0,0,0.06); position: relative; }
+    .pane-head { display: flex; align-items: center; gap: 10px; padding: 14px 18px; border-bottom: 1px solid var(--color-border-light); font-size: 13px; font-weight: 700; }
+    .pane-body { padding: 14px 16px; max-height: 70vh; overflow: auto; }
+    .orig-table { width: 100%; border-collapse: collapse; font-size: 11px; }
+    .orig-table td { border: 1px solid var(--color-border-light); padding: 4px 6px; white-space: nowrap; }
+    .orig-table tr:first-child td { background: var(--color-surface); font-weight: 700; }
+    .file-switch { display: flex; gap: 6px; flex-wrap: wrap; margin-left: auto; }
+    .file-switch button { font-size: 11px; border: 1px solid var(--color-border); background: #fff; border-radius: 8px; padding: 3px 9px; cursor: pointer; }
+    .file-switch button.active { background: var(--color-primary-faint); border-color: var(--color-primary); color: var(--color-primary); }
+    .pdf-frame { width: 100%; height: 66vh; border: none; }
+
+    .wsum { border: 1px solid var(--color-border); border-radius: 12px; margin-bottom: 10px; overflow: hidden; }
+    .wsum-head { display: grid; grid-template-columns: 2.2fr repeat(5, 1fr) 20px; gap: 4px; align-items: center; padding: 10px 12px; background: var(--color-surface); cursor: pointer; }
+    .wsum-head .wname { font-weight: 700; font-size: 12.5px; display: flex; align-items: center; gap: 7px; }
+    .wsum-cell { font-size: 12.5px; text-align: center; border-radius: 6px; padding: 3px 2px; }
+    .wsum-cell.editable { cursor: text; }
+    .wsum-cell.low { background: var(--color-warning-light); }
+    .wsum-cell.issue { background: var(--color-danger-light); color: var(--color-danger); font-weight: 700; }
+    .wsum-cell.derived { color: var(--color-primary); font-style: italic; }
+    .wsum-cell .derived-dot { font-style: normal; font-weight: 700; margin-left: 2px; vertical-align: super; font-size: 9px; color: var(--color-primary); opacity: .8; }
+    .wsum-colhead { display: grid; grid-template-columns: 2.2fr repeat(5, 1fr) 20px; gap: 4px; padding: 0 12px 6px; font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .4px; color: var(--color-text-muted); }
+    .match-chip { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 10px; }
+    .match-chip.ok { background: var(--color-success-light); color: var(--color-success); }
+    .match-chip.fuzzy { background: var(--color-warning-light); color: #92600A; }
+    .match-chip.none { background: var(--color-danger-light); color: var(--color-danger); }
+    .daily { padding: 6px 12px 12px; display: none; background: #fff; }
+    .daily.show { display: block; }
+    .daily table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+    .daily th { text-align: left; color: var(--color-text-muted); font-size: 9.5px; text-transform: uppercase; padding: 4px 8px; }
+    .daily td { padding: 4px 8px; border-top: 1px solid var(--color-border-light); }
+    .daily td.low { background: var(--color-warning-light); }
+    .daily td.issue { background: var(--color-danger-light); color: var(--color-danger); font-weight: 700; }
+    .daily td.editable { cursor: text; }
+
+    .issues-panel { background: #fff; border: 1px solid var(--color-border); border-radius: 16px; box-shadow: 0 4px 24px rgba(0,0,0,0.06); overflow: hidden; }
+    .issue-item { display: flex; gap: 10px; padding: 11px 16px; border-bottom: 1px solid var(--color-border-light); cursor: pointer; }
+    .issue-item:hover { background: var(--color-surface); }
+    .issue-item .ic { flex-shrink: 0; font-size: 15px; }
+    .issue-item.error .ic { color: var(--color-danger); }
+    .issue-item.warning .ic { color: var(--color-warning); }
+    .issue-reason { font-size: 12.5px; font-weight: 600; color: var(--color-text); }
+    .issue-loc { font-size: 11px; color: var(--color-text-muted); font-family: 'SFMono-Regular', Consolas, monospace; margin-top: 1px; }
+    .cell-flash { animation: flash 1.4s ease; }
+    @keyframes flash { 0%,100% { box-shadow: none; } 30% { box-shadow: 0 0 0 3px rgba(var(--color-primary-rgb),0.5); } }
+
+    .empty { text-align: center; padding: 48px 20px; color: var(--color-text-muted); }
+    .empty i { font-size: 42px; color: var(--color-primary-lighter); display: block; margin-bottom: 12px; }
+    .stat-tiles { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+    .stat-tile { flex: 1; min-width: 140px; background: #fff; border: 1px solid var(--color-border); border-radius: 14px; padding: 14px 16px; }
+    .stat-tile .t { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--color-text-muted); }
+    .stat-tile .n { font-size: 24px; font-weight: 800; color: var(--color-text); margin-top: 3px; }
+    .fade-in-up { animation: fadeInUp 0.4s cubic-bezier(.2,.7,.3,1) both; }
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* ── AI extraction console (client upload) ── */
+    .ai-console { margin-top: 12px; background: #0f1b1a; border: 1px solid #1c3a37; border-radius: 12px; overflow: hidden; }
+    .ai-console-head { display: flex; align-items: center; gap: 7px; padding: 8px 12px; background: #0b1413; border-bottom: 1px solid #1c3a37; }
+    .ai-console-head .d { width: 9px; height: 9px; border-radius: 50%; }
+    .ai-console-head .d.r { background: #ff5f56; } .ai-console-head .d.y { background: #ffbd2e; } .ai-console-head .d.g { background: #27c93f; }
+    .ai-console-head .lbl { margin-left: 6px; font-size: 11px; color: #6ea8a2; font-weight: 700; letter-spacing: .4px; display: flex; align-items: center; gap: 6px; }
+    .ai-console-log { padding: 10px 14px; max-height: 240px; overflow: auto; font-family: 'SFMono-Regular', Consolas, monospace; font-size: 12px; line-height: 1.95; }
+    .logline { color: #9fe6df; opacity: 0; transform: translateY(3px); animation: logIn .22s forwards; white-space: pre-wrap; }
+    .logline .mut { color: #5a8280; } .logline .ok { color: #38d39f; } .logline .warn { color: #f5c451; } .logline .hl { color: #e9fffb; font-weight: 600; }
+    .logline.cursor::after { content: '▋'; color: #38d39f; animation: blink 1s steps(2) infinite; margin-left: 2px; }
+    @keyframes logIn { to { opacity: 1; transform: none; } }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    /* ── Streamed extracted-rows preview (client upload) ── */
+    .xrows { margin-top: 12px; border: 1px solid var(--color-border); border-radius: 12px; overflow: hidden; }
+    .xrows-head { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--color-text-muted); padding: 9px 14px; background: var(--color-surface); border-bottom: 1px solid var(--color-border-light); }
+    .xrows table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+    .xrows th { text-align: left; font-size: 9.5px; text-transform: uppercase; letter-spacing: .4px; color: var(--color-text-muted); padding: 5px 14px; }
+    .xrows td { padding: 7px 14px; border-top: 1px solid var(--color-border-light); }
+    .xrow { opacity: 0; transform: translateX(-6px); animation: rowIn .3s forwards; }
+    @keyframes rowIn { to { opacity: 1; transform: none; } }
+    .cdot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 7px; vertical-align: middle; }
+    .cdot.g { background: var(--color-success); } .cdot.y { background: var(--color-warning); }
+    .skip-link { font-size: 11px; color: var(--color-primary); cursor: pointer; margin-left: auto; font-weight: 600; }
+
+    /* ── Reviewer scan-and-reveal ── */
+    .pane-body { position: relative; }
+    .scan-overlay { position: absolute; inset: 0; pointer-events: none; z-index: 6; overflow: hidden; }
+    .scan-line { position: absolute; left: 0; right: 0; height: 3px; top: -12px; background: linear-gradient(90deg, transparent, var(--color-primary), transparent); box-shadow: 0 0 18px 5px rgba(var(--color-primary-rgb), .55); animation: scanDown 2.4s cubic-bezier(.4,0,.2,1) forwards; }
+    .scan-glow { position: absolute; left: 0; right: 0; height: 80px; top: -90px; background: linear-gradient(180deg, rgba(var(--color-primary-rgb), .16), transparent); animation: scanDown 2.4s cubic-bezier(.4,0,.2,1) forwards; }
+    @keyframes scanDown { from { top: -12px; } to { top: 102%; } }
+    .wsum.row-hidden { opacity: 0; transform: translateY(8px); }
+    .wsum.row-in { animation: rowIn .4s forwards; }
+    .orig-row-hl { background: rgba(var(--color-primary-rgb), .16) !important; transition: background .25s; }
+    .replay-btn { background: var(--color-primary-faint); border: 1px solid var(--color-primary); color: var(--color-primary); border-radius: 8px; font-size: 11px; font-weight: 700; padding: 3px 10px; cursor: pointer; margin-left: 8px; display: inline-flex; align-items: center; gap: 4px; }
+    .replay-btn:hover { background: var(--color-primary); color: #fff; }
+
+    /* ════ Polish layer — modern identity + micro-interactions ════ */
+    .panel { transition: box-shadow .25s ease; }
+    .pane-body::-webkit-scrollbar, .ai-console-log::-webkit-scrollbar { width: 9px; height: 9px; }
+    .pane-body::-webkit-scrollbar-thumb { background: rgba(0,0,0,.14); border-radius: 8px; }
+    .ai-console-log::-webkit-scrollbar-thumb { background: rgba(255,255,255,.14); border-radius: 8px; }
+
+    /* Client-type avatar chip */
+    .cl-ava { display: inline-flex; align-items: center; justify-content: center; border-radius: 12px; flex-shrink: 0;
+      background: color-mix(in srgb, var(--acc) 13%, #fff); color: var(--acc);
+      border: 1px solid color-mix(in srgb, var(--acc) 24%, #fff); font-size: 17px; }
+    .cl-cell { display: flex; align-items: center; gap: 12px; }
+    .cl-cell .nm { font-weight: 700; color: var(--color-text); line-height: 1.2; }
+    .cl-cell .sub { font-size: 11px; color: var(--color-text-muted); margin-top: 2px; text-transform: capitalize; }
+
+    /* Confidence meter */
+    .meter { display: inline-block; width: 64px; height: 7px; border-radius: 5px; background: var(--color-border-light); overflow: hidden; vertical-align: middle; margin-right: 8px; }
+    .meter-fill { display: block; height: 100%; border-radius: 5px; transition: width .7s cubic-bezier(.2,.7,.3,1); }
+    .meter.hi .meter-fill  { background: linear-gradient(90deg, var(--color-primary), var(--color-success)); }
+    .meter.mid .meter-fill { background: linear-gradient(90deg, var(--color-primary-light), var(--color-primary)); }
+    .meter.lo .meter-fill  { background: var(--color-warning); }
+    .meter-val { font-size: 12px; font-weight: 700; color: var(--color-text); }
+
+    /* Status pill leading dot */
+    .pill .pdot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; display: inline-block; }
+
+    /* Premium stat tiles with icon chips */
+    .stat-tile { display: flex; align-items: center; gap: 13px; transition: transform .2s ease, box-shadow .2s ease; }
+    .stat-tile:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(0,0,0,.08); }
+    .stat-tile .st-ic { width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 19px; flex-shrink: 0; }
+    .st-ic.c-teal  { background: var(--color-primary-faint); color: var(--color-primary); }
+    .st-ic.c-green { background: var(--color-success-light); color: var(--color-success); }
+    .st-ic.c-red   { background: var(--color-danger-light);  color: var(--color-danger); }
+    .st-ic.c-amber { background: var(--color-warning-light); color: #92600A; }
+    .st-ic.c-blue  { background: var(--color-info-light);    color: var(--color-info); }
+    .stat-tile .n { font-size: 22px; line-height: 1.15; }
+
+    /* Queue row hover lift + left accent */
+    .ts-table tbody tr.row-clickable { transition: background .15s, box-shadow .15s; }
+    .ts-table tbody tr.row-clickable:hover { background: var(--color-primary-faint); box-shadow: inset 3px 0 0 var(--color-primary); }
+    .ts-table td { vertical-align: middle; }
+
+    /* Worker summary row hover */
+    .wsum { transition: box-shadow .2s, border-color .2s; }
+    .wsum:hover { border-color: var(--color-primary-lighter); box-shadow: 0 4px 14px rgba(var(--color-primary-rgb),.09); }
+
+    /* Upload zone bob */
+    .upload-zone .upload-icon { transition: transform .25s; }
+    .upload-zone:hover .upload-icon { transform: translateY(-3px) scale(1.04); }
+
+    /* Action button group */
+    .act-group { display: inline-flex; gap: 6px; align-items: center; }
+    .act-group .btn { border-radius: 9px; width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; padding: 0; }
+
+    /* ════════════ AURORA GLASS redesign (this use case only) ════════════ */
+    .content { background:
+        radial-gradient(900px 420px at 88% -8%, rgba(31,168,159,.08), transparent 60%),
+        radial-gradient(760px 380px at -6% 8%, rgba(77,197,190,.07), transparent 55%); }
+    .panel { background: linear-gradient(170deg, #ffffff 0%, #f7fcfb 100%); border: 1px solid #dcefed; box-shadow: 0 12px 32px rgba(25,141,135,.08); }
+    .pane  { background: linear-gradient(170deg, #ffffff 0%, #f8fcfc 100%); border: 1px solid #dcefed; box-shadow: 0 12px 32px rgba(25,141,135,.08); }
+    .stat-tile { background: linear-gradient(165deg, #ffffff, #f4fbfa); border: 1px solid #dcefed; }
+
+    /* Upload zone — aurora */
+    .upload-zone { background: linear-gradient(160deg, #fbfefe, #eef8f7); border: 2px dashed #cbe7e4; border-radius: 16px; }
+    .upload-zone:hover, .upload-zone.drag-over { border-color: var(--color-primary); background: linear-gradient(160deg, #f1faf9, #e6f5f3); box-shadow: 0 0 0 5px rgba(var(--color-primary-rgb),.07); }
+
+    /* File card — frosted glass */
+    .fcard.glass { border: 1px solid #dcefed; background: linear-gradient(170deg, #ffffff, #f7fcfb); box-shadow: 0 12px 32px rgba(25,141,135,.09); border-radius: 18px; padding: 15px 15px 13px; }
+
+    /* Extraction stage */
+    .xtract { position: relative; margin-top: 13px; border-radius: 16px; overflow: hidden;
+      background: linear-gradient(155deg, #ffffff 0%, #f2fbf9 55%, #e8f6f4 100%); border: 1px solid #d8efed; }
+    .xtract-aurora { position: absolute; inset: 0; pointer-events: none; }
+    .xtract-aurora::before { content: ''; position: absolute; top: -90px; right: -60px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(31,168,159,.22), transparent 70%); }
+    .xtract-aurora::after  { content: ''; position: absolute; bottom: -80px; left: -50px; width: 220px; height: 220px; border-radius: 50%; background: radial-gradient(circle, rgba(77,197,190,.20), transparent 70%); }
+    .xtract-inner { position: relative; z-index: 1; padding: 17px 18px 16px; }
+    .xtract-head { display: flex; align-items: center; gap: 12px; }
+    .xtract-core { width: 40px; height: 40px; border-radius: 12px; flex-shrink: 0; background: rgba(255,255,255,.72); border: 1px solid #d3ecea; color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-size: 18px; animation: corePulse 1.8s ease-in-out infinite; }
+    @keyframes corePulse { 0%,100% { box-shadow: 0 0 0 0 rgba(var(--color-primary-rgb),.30); } 50% { box-shadow: 0 0 0 8px rgba(var(--color-primary-rgb),0); } }
+    .xtract-title { font-size: 13.5px; font-weight: 700; color: var(--color-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .xtract-title b { color: var(--color-primary-dark); }
+    .xtract-status { font-size: 11.5px; color: var(--color-text-muted); margin-top: 2px; min-height: 16px; }
+    .xtract-status.done { color: var(--color-success); font-weight: 600; }
+    .xtract-pct { font-size: 15px; font-weight: 800; color: var(--color-primary); font-variant-numeric: tabular-nums; }
+    .xtract-pb { height: 7px; border-radius: 5px; background: #dcefed; overflow: hidden; margin: 14px 0 16px; }
+    .xtract-pb > div { height: 100%; width: 0%; border-radius: 5px; background: linear-gradient(90deg, var(--color-primary), var(--color-success)); box-shadow: 0 0 10px rgba(var(--color-primary-rgb),.4); }
+    .roster-head { display: flex; justify-content: space-between; font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--color-text-muted); margin-bottom: 9px; }
+    .roster-head span:last-child { color: var(--color-primary); font-variant-numeric: tabular-nums; }
+    .roster { display: flex; flex-wrap: wrap; gap: 7px; }
+    .wchip { display: inline-flex; align-items: center; gap: 7px; padding: 5px 11px 5px 5px; border-radius: 30px; font-size: 11.5px; font-weight: 600; color: var(--color-text);
+      background: rgba(255,255,255,.80); border: 1px solid #d8efed; box-shadow: 0 2px 8px rgba(25,141,135,.06); animation: rowIn .32s both; }
+    .wchip .av { width: 22px; height: 22px; border-radius: 50%; background: var(--color-primary-faint); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 800; }
+    .wchip .cdot { width: 7px; height: 7px; border-radius: 50%; }
+    .wchip .cdot.g { background: var(--color-success); } .wchip .cdot.y { background: var(--color-warning); }
+    .kpis { display: none; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+    .kpis.show { display: flex; }
+    .kpi { flex: 1; min-width: 92px; background: rgba(255,255,255,.74); border: 1px solid #d8efed; border-radius: 14px; padding: 13px 10px; text-align: center; animation: rowIn .45s both; }
+    .kpi .counter { font-size: 24px; font-weight: 800; color: var(--color-primary-dark); line-height: 1; font-variant-numeric: tabular-nums; }
+    .kpi .counter-period { font-size: 15px; font-weight: 800; color: var(--color-primary-dark); line-height: 1.5; }
+    .kpi .counter-lbl { font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--color-text-muted); margin-top: 5px; }
+
+    /* Confidence ring */
+    .cring-wrap { flex-shrink: 0; display: flex; }
+    .cring circle:last-of-type { transition: stroke-dashoffset 1s cubic-bezier(.2,.7,.3,1); }
+    .wname .wring { display: flex; flex-shrink: 0; }
+    .wname > span.wsum-cell, .wname > span:not(.match-chip):not(.wring) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+    /* ── Monthly dashboard — aurora client cards ── */
+    .dash-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
+    .dcard { position: relative; background: linear-gradient(170deg, #ffffff, #f7fcfb); border: 1px solid #dcefed; border-radius: 18px; box-shadow: 0 12px 32px rgba(25,141,135,.08); padding: 18px; overflow: hidden; transition: transform .22s ease, box-shadow .22s ease; }
+    .dcard:hover { transform: translateY(-3px); box-shadow: 0 20px 44px rgba(25,141,135,.15); }
+    .dcard::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--acc, var(--color-primary)); }
+    .dcard.st-approved { --acc: var(--color-success); } .dcard.st-needs { --acc: var(--color-warning); }
+    .dcard.st-returned { --acc: var(--color-danger); } .dcard.st-submitted { --acc: var(--color-info); } .dcard.st-notsub { --acc: #cfe2e0; }
+    .dcard.await { background: linear-gradient(170deg, #fbfdfd, #f3f8f8); border-style: dashed; }
+    .dcard-top { display: flex; align-items: center; gap: 11px; margin-bottom: 15px; }
+    .dcard-id { flex: 1; min-width: 0; } .dcard-id .nm { font-weight: 700; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .dcard-id .sub { font-size: 11px; color: var(--color-text-muted); text-transform: capitalize; }
+    .dcard-mid { display: flex; align-items: center; gap: 16px; min-height: 76px; }
+    .dcard-ring { text-align: center; flex-shrink: 0; }
+    .dcard-ring-lbl { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--color-text-muted); margin-top: 2px; }
+    .dcard-await { width: 72px; height: 72px; border-radius: 50%; background: var(--color-surface); display: flex; align-items: center; justify-content: center; color: var(--color-primary-lighter); font-size: 28px; flex-shrink: 0; }
+    .dcard-metrics { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 11px 14px; }
+    .dcard-metrics b { font-size: 17px; font-weight: 800; color: var(--color-text); display: block; line-height: 1; }
+    .dcard-metrics span { font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .4px; color: var(--color-text-muted); }
+    .dcard-metrics .bad b { color: var(--color-danger); } .dcard-metrics .good b { color: var(--color-success); }
+    .dcard-await-txt { flex: 1; font-size: 13px; color: var(--color-text-muted); line-height: 1.5; }
+    .dcard-actions { margin-top: 15px; display: flex; justify-content: flex-end; }
+    .dcard-actions:empty { display: none; }
+
+    /* ── Client "Your Submissions" — aurora cards ── */
+    .scards { display: flex; flex-direction: column; gap: 12px; }
+    .scard { position: relative; display: flex; align-items: center; gap: 16px; background: linear-gradient(170deg, #ffffff, #f7fcfb); border: 1px solid #dcefed; border-radius: 16px; box-shadow: 0 8px 24px rgba(25,141,135,.07); padding: 15px 18px 15px 22px; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
+    .scard:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(25,141,135,.13); }
+    .scard::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--acc, var(--color-primary)); }
+    .scard.st-approved { --acc: var(--color-success); } .scard.st-needs { --acc: var(--color-warning); }
+    .scard.st-returned { --acc: var(--color-danger); } .scard.st-submitted { --acc: var(--color-info); }
+    .scard-ring { text-align: center; flex-shrink: 0; }
+    .scard-ring-lbl { font-size: 8.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--color-text-muted); margin-top: 1px; }
+    .scard-main { flex: 1; min-width: 0; }
+    .scard-month { font-size: 15px; font-weight: 800; color: var(--color-text); }
+    .scard-meta { font-size: 12px; color: var(--color-text-muted); margin-top: 3px; display: flex; gap: 7px; align-items: center; flex-wrap: wrap; }
+    .scard-note { margin-top: 9px; font-size: 12px; color: #8a5a00; background: var(--color-warning-light); border-radius: 9px; padding: 7px 11px; display: flex; gap: 7px; align-items: flex-start; line-height: 1.45; }
+    .scard.st-returned .scard-note { color: #8a1a26; background: var(--color-danger-light); }
+    .scard-side { text-align: right; flex-shrink: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+    .scard-date { font-size: 11px; color: var(--color-text-muted); }
+
+    /* ── Queue rows — status-colored left accent (ties to dashboard cards) ── */
+    .ts-table tbody tr.qrow { box-shadow: inset 4px 0 0 var(--qacc, transparent); }
+    .ts-table tbody tr.qrow.st-approved { --qacc: var(--color-success); } .ts-table tbody tr.qrow.st-needs { --qacc: var(--color-warning); }
+    .ts-table tbody tr.qrow.st-returned { --qacc: var(--color-danger); } .ts-table tbody tr.qrow.st-submitted { --qacc: var(--color-info); }
+    .ts-table tbody tr.row-clickable.qrow:hover { background: var(--color-primary-faint); box-shadow: inset 4px 0 0 var(--qacc, var(--color-primary)); }
+
+    /* ── Download affordances ── */
+    .pane-dl { border: 1px solid var(--color-border); background: #fff; color: var(--color-text-muted); border-radius: 8px; width: 28px; height: 28px; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; cursor: pointer; text-decoration: none; margin-left: 8px; transition: all .15s; }
+    .pane-dl:hover { color: var(--color-primary); border-color: var(--color-primary); background: var(--color-primary-faint); }
+    .scard-dl { border: 1px solid #cfe7e4; background: #fff; color: var(--color-success); border-radius: 9px; padding: 6px 12px; font-size: 11.5px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; transition: all .15s; }
+    .scard-dl:hover { background: var(--color-success-light); border-color: var(--color-success); }
+  </style>
+</head>
+<body>
+<div class="app-wrapper">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand"><img src="/unifiedwp/assets/logo.png" alt="Logo" class="sidebar-logo"></div>
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <a href="/unifiedwp/" class="nav-item" data-page="landing"><i class="bi bi-house-door"></i><span>Home</span></a>
+        <a href="/unifiedwp/tasks" class="nav-item" data-page="tasks"><i class="bi bi-check2-square"></i><span>My Tasks</span><span class="nav-badge d-none" id="tasksBadge">0</span></a>
+      </div>
+      <div class="nav-section"><div class="nav-section-label">Services</div>
+        <a href="/unifiedwp/services" class="nav-item" data-page="services"><i class="bi bi-grid-3x3-gap"></i><span>Service Catalog</span></a>
+      </div>
+      <div class="nav-section"><div class="nav-section-label">Insights</div>
+        <a href="/unifiedwp/analytics" class="nav-item" data-page="analytics"><i class="bi bi-bar-chart-line"></i><span>Analytics</span></a>
+      </div>
+      <div class="nav-section"><div class="nav-section-label">Support</div>
+        <a href="/unifiedwp/helpdesk" class="nav-item" data-page="helpdesk"><i class="bi bi-headset"></i><span>Help Desk</span></a>
+        <a href="/unifiedwp/directory" class="nav-item" data-page="directory"><i class="bi bi-people"></i><span>Directory</span></a>
+      </div>
+      <div class="nav-section"><div class="nav-section-label">AI Use Cases</div>
+        <a href="/unifiedwp/leave-assistant" class="nav-item" data-page="leave-assistant"><i class="bi bi-person-gear"></i><span>My Assistant</span></a>
+        <a href="/unifiedwp/proposal-eval" class="nav-item" data-page="proposal-eval"><i class="bi bi-file-earmark-check"></i><span>Proposal Evaluator</span></a>
+        <a href="/unifiedwp/resume-eval" class="nav-item" data-page="resume-eval"><i class="bi bi-person-lines-fill"></i><span>Talent Assessor</span></a>
+        <a href="/unifiedwp/doc-chat" class="nav-item" data-page="doc-chat"><i class="bi bi-chat-square-text"></i><span>Knowledge Assistant</span></a>
+        <a href="/unifiedwp/invoice-matcher" class="nav-item" data-page="invoice-matcher"><i class="bi bi-receipt-cutoff"></i><span>Invoice Validator</span></a>
+        <a href="/unifiedwp/timesheet-validator" class="nav-item" data-page="timesheet-validator"><i class="bi bi-calendar2-week"></i><span>Timesheet Validator</span></a>
+      </div>
+      <div class="nav-section"><div class="nav-section-label">Performance</div>
+        <a href="/unifiedwp/goals" class="nav-item" data-page="goals"><i class="bi bi-bullseye"></i><span>Goals &amp; OKR</span></a>
+        <a href="/unifiedwp/appraisal" class="nav-item" data-page="appraisal"><i class="bi bi-bar-chart-steps"></i><span>Performance</span></a>
+        <a href="/unifiedwp/attendance" class="nav-item" data-page="attendance"><i class="bi bi-clock-history"></i><span>Attendance</span></a>
+      </div>
+      <div class="nav-section"><div class="nav-section-label">Enterprise</div>
+        <a href="/unifiedwp/ems" class="nav-item" data-page="ems"><i class="bi bi-building-gear"></i><span>CMS</span></a>
+      </div>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="sidebar-user">
+        <div class="user-avatar-sidebar" id="sidebarAvatar">A</div>
+        <div class="sidebar-user-details">
+          <div class="sidebar-user-name" id="sidebarUserName">Loading...</div>
+          <div class="sidebar-user-role" id="sidebarUserRole">--</div>
+        </div>
+      </div>
+      <a href="/unifiedwp/customize" class="sidebar-logout" title="Customize"><i class="bi bi-palette2"></i></a>
+      <a href="/unifiedwp/api/auth/logout" class="sidebar-logout" title="Sign Out"><i class="bi bi-box-arrow-right"></i></a>
+    </div>
+  </aside>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <div class="main-wrapper">
+    <header class="topbar">
+      <button class="topbar-toggle" id="sidebarToggle"><i class="bi bi-list"></i></button>
+      <img src="/unifiedwp/assets/logo.png" alt="Logo" class="topbar-logo" id="topbarLogo">
+      <div class="topbar-right"></div>
+    </header>
+
+    <main class="content">
+
+      <!-- ══════════════ CLIENT PORTAL ══════════════ -->
+      <section id="clientApp" class="d-none fade-in-up">
+        <div class="ai-hero">
+          <div class="ai-hero-grid"></div><div class="ai-hero-glow"></div>
+          <div class="ai-hero-bc">AI Use Cases &rsaquo; <span>Timesheet Validator</span></div>
+          <div class="ai-hero-body">
+            <div class="ai-hero-icon"><i class="bi bi-calendar2-week"></i></div>
+            <div>
+              <div class="ai-hero-title">Submit Your Monthly Timesheet</div>
+              <div class="ai-hero-sub" id="clientHeroSub">Upload your workers' timesheet in any format — Excel, CSV or PDF. Our AI reads it instantly and gives you a receipt. No fixed template required.</div>
+              <div class="ai-hero-badges">
+                <span class="ai-badge"><i class="bi bi-cpu"></i>AI Extraction</span>
+                <span class="ai-badge"><i class="bi bi-file-earmark-spreadsheet"></i>Any Format</span>
+                <span class="ai-badge"><i class="bi bi-translate"></i>Arabic &amp; English</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div class="panel-head-icon"><i class="bi bi-cloud-upload"></i></div>
+            <div><div class="panel-head-title">Upload Timesheet</div><div class="panel-head-sub">Select the month, then drop one or more files</div></div>
+          </div>
+          <div class="panel-body">
+            <div class="row g-3 align-items-end mb-3">
+              <div class="col-sm-5">
+                <label class="form-label" style="font-size:12px;font-weight:700;color:var(--color-text-muted)">Timesheet Month</label>
+                <input type="month" class="form-control" id="periodInput" value="2026-11">
+              </div>
+            </div>
+            <div class="upload-zone" id="uploadZone">
+              <input type="file" id="fileInput" accept=".xlsx,.xls,.csv,.pdf" hidden multiple>
+              <i class="bi bi-file-earmark-arrow-up upload-icon"></i>
+              <div class="upload-title">Drop timesheet files here</div>
+              <p class="upload-hint">or <strong>click to browse</strong> · Excel, CSV or PDF</p>
+            </div>
+            <div id="fileList"></div>
+            <div class="mt-3 d-flex justify-content-end">
+              <button class="btn-ai" id="btnSubmitTs" disabled><i class="bi bi-send-check me-2"></i>Submit to Reviewer</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div class="panel-head-icon"><i class="bi bi-list-check"></i></div>
+            <div><div class="panel-head-title">Your Submissions</div><div class="panel-head-sub">Status of everything you've sent</div></div>
+          </div>
+          <div class="panel-body" id="clientSubsBody"><div class="empty"><i class="bi bi-inbox"></i>No submissions yet.</div></div>
+        </div>
+      </section>
+
+      <!-- ══════════════ REVIEWER ══════════════ -->
+      <section id="reviewerApp" class="d-none fade-in-up">
+        <div class="ai-hero">
+          <div class="ai-hero-grid"></div><div class="ai-hero-glow"></div>
+          <div class="ai-hero-bc">AI Use Cases &rsaquo; <span>Timesheet Validator</span></div>
+          <div class="ai-hero-body">
+            <div class="ai-hero-icon"><i class="bi bi-calendar2-week"></i></div>
+            <div>
+              <div class="ai-hero-title">Timesheet Validator</div>
+              <div class="ai-hero-sub">Review AI-standardized timesheets from every client, fix flagged cells, and approve for payroll &amp; invoicing — all in one consistent format.</div>
+              <div class="ai-hero-badges">
+                <span class="ai-badge"><i class="bi bi-cpu"></i>AI Standardization</span>
+                <span class="ai-badge"><i class="bi bi-shield-check"></i>Validation Rules</span>
+                <span class="ai-badge"><i class="bi bi-pencil-square"></i>Audit Trail</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ts-tabs">
+          <button class="ts-tab active" data-tab="queue"><i class="bi bi-inboxes me-1"></i>Review Queue</button>
+          <button class="ts-tab" data-tab="dashboard"><i class="bi bi-grid-1x2 me-1"></i>Monthly Dashboard</button>
+        </div>
+
+        <!-- QUEUE -->
+        <div id="tabQueue">
+          <div class="panel">
+            <div class="panel-body">
+              <div class="row g-2 align-items-end">
+                <div class="col-sm-3"><label class="form-label" style="font-size:11px;font-weight:700;color:var(--color-text-muted)">Client</label><select class="form-select form-select-sm" id="fltClient"><option value="">All clients</option></select></div>
+                <div class="col-sm-3"><label class="form-label" style="font-size:11px;font-weight:700;color:var(--color-text-muted)">Month</label><input type="month" class="form-control form-control-sm" id="fltMonth"></div>
+                <div class="col-sm-3"><label class="form-label" style="font-size:11px;font-weight:700;color:var(--color-text-muted)">Status</label><select class="form-select form-select-sm" id="fltStatus"><option value="">All statuses</option><option value="submitted">Submitted</option><option value="approved">Approved</option><option value="returned">Returned</option></select></div>
+                <div class="col-sm-3 text-end"><button class="btn btn-sm btn-outline-secondary" id="btnBulkApprove"><i class="bi bi-check2-all me-1"></i>Bulk-approve clean</button> <button class="btn btn-sm btn-outline-secondary" id="btnResetDemo" title="Reset timesheet demo data"><i class="bi bi-arrow-counterclockwise"></i></button></div>
+              </div>
+            </div>
+          </div>
+          <div class="panel"><div class="panel-body p-0"><div style="overflow-x:auto"><table class="ts-table"><thead><tr>
+            <th style="width:56px"></th><th>Client</th><th>Month</th><th>Workers</th><th>Issues</th><th>Confidence</th><th>Status</th><th>Submitted</th>
+          </tr></thead><tbody id="queueBody"></tbody></table></div></div></div>
+        </div>
+
+        <!-- REVIEW (split) -->
+        <div id="tabReview" class="d-none">
+          <button class="btn btn-sm btn-outline-secondary mb-3" id="btnBackQueue"><i class="bi bi-arrow-left me-1"></i>Back to queue</button>
+          <div id="reviewHead" class="stat-tiles"></div>
+          <div class="split">
+            <div class="pane">
+              <div class="pane-head"><i class="bi bi-file-earmark"></i>Original File<div class="file-switch" id="fileSwitch"></div><a class="pane-dl" id="origDl" title="Download original file" download><i class="bi bi-download"></i></a></div>
+              <div class="pane-body" id="origPane"></div>
+            </div>
+            <div class="pane">
+              <div class="pane-head"><i class="bi bi-table"></i>Standardized Data<span class="src-chip" id="srcChip" style="margin-left:auto"></span><button class="replay-btn" id="btnReplay"><i class="bi bi-play-fill"></i>Replay AI</button><a class="pane-dl" id="stdDl" title="Download Standardized Timesheet" download><i class="bi bi-file-earmark-excel"></i></a></div>
+              <div class="pane-body" id="stdPane"></div>
+            </div>
+          </div>
+          <div class="issues-panel mt-3" id="issuesPanel"></div>
+          <div class="d-flex gap-2 justify-content-end mt-3">
+            <button class="btn btn-outline-danger" id="btnReturn"><i class="bi bi-arrow-return-left me-1"></i>Return to Client</button>
+            <button class="btn-ai" id="btnApprove"><i class="bi bi-cash-stack me-2"></i>Approve &amp; Send to Payroll</button>
+          </div>
+        </div>
+
+        <!-- DASHBOARD -->
+        <div id="tabDashboard" class="d-none">
+          <div class="panel"><div class="panel-body">
+            <div class="row g-2 align-items-end">
+              <div class="col-sm-4"><label class="form-label" style="font-size:11px;font-weight:700;color:var(--color-text-muted)">Month</label><input type="month" class="form-control form-control-sm" id="dashMonth" value="2026-11"></div>
+              <div class="col-sm-8 text-end"><a class="btn-ai" id="btnExportAll" style="display:inline-flex;align-items:center;padding:9px 16px;font-size:13px;text-decoration:none" download><i class="bi bi-file-earmark-excel me-2"></i>Export all — Standardized Timesheets</a></div>
+            </div>
+          </div></div>
+          <div class="stat-tiles" id="dashTiles"></div>
+          <div class="dash-cards" id="dashCards"></div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/unifiedwp/js/api.js"></script>
+<script src="/unifiedwp/js/timesheet-validator.js"></script>
+</body>
+</html>

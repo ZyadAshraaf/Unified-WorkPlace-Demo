@@ -356,3 +356,206 @@ User asked for a logo more related to the name. Compared 8 bootstrap-icons in th
 - Old unused assets left in place (wind-sbm-white.png, oracle-*.png, powered-*.png) - unreferenced, not deleted
 - Verified live in browser on :4044 (home = white sidebar mark + teal topbar mark + no oracle; login = white mark on sky, teal mark on card, no oracle)
 | 15:42 | Session end: 16 writes across 10 files (services.html, leave-assistant.js, analytics.js, leaves.js, wfh.js) | 14 reads | ~47004 tok |
+
+## Session: 2026-12-03 15:46
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+
+## Session: 2026-12-07 14:50
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+| 14:54 | Created AI_ENDPOINTS.txt | — | ~769 |
+| 14:54 | Session end: 1 writes across 1 files (AI_ENDPOINTS.txt) | 0 reads | ~824 tok |
+| 14:55 | Edited AI_ENDPOINTS.txt | expanded (+54 lines) | ~664 |
+| 14:55 | Session end: 2 writes across 1 files (AI_ENDPOINTS.txt) | 1 reads | ~8629 tok |
+| 15:24 | Session end: 2 writes across 1 files (AI_ENDPOINTS.txt) | 1 reads | ~8629 tok |
+
+## Session: 2026-12-09 14:14
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+
+## Session: 2026-12-13 23:18
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+| 23:39 | Created utils/arabicShape.js | — | ~1767 |
+| 23:40 | Created scripts/seed-timesheets.js | — | ~5968 |
+| 23:53 | Edited data/users.json | expanded (+56 lines) | ~412 |
+| 23:56 | Created utils/timesheetEngine.js | — | ~4931 |
+| 23:56 | Edited utils/timesheetEngine.js | modified slice() | ~42 |
+| 23:58 | Created routes/timesheets.js | — | ~5493 |
+| 23:58 | Edited server.js | 1→2 lines | ~46 |
+| 23:58 | Edited server.js | inline fix | ~20 |
+| 00:00 | Created views/timesheet-validator.html | — | ~7044 |
+| 00:03 | Created public/js/timesheet-validator.js | — | ~8039 |
+| 00:03 | Edited views/login.html | expanded (+8 lines) | ~203 |
+| 00:52 | Created scripts/test-extraction.js | — | ~1002 |
+| 00:56 | Edited views/timesheet-validator.html | inline fix | ~91 |
+| 00:56 | Edited public/js/timesheet-validator.js | added optional chaining | ~133 |
+| 00:57 | Created ../../../../.claude/projects/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/memory/groq-key-invalid.md | — | ~267 |
+| 00:57 | Created ../../../../.claude/projects/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/memory/timesheet-validator-module.md | — | ~433 |
+| 00:57 | Edited ../../../../.claude/projects/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/memory/MEMORY.md | 1→3 lines | ~115 |
+| 00:58 | Session end: 17 writes across 13 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 14 reads | ~74003 tok |
+| 01:03 | Edited scripts/seed-timesheets.js | modified genFactory() | ~1497 |
+| 01:04 | Edited routes/timesheets.js | 2→3 lines | ~58 |
+| 01:06 | Session end: 19 writes across 13 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 15 reads | ~81526 tok |
+| 11:26 | Session end: 19 writes across 13 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 15 reads | ~81526 tok |
+| 11:30 | Edited views/timesheet-validator.html | expanded (+37 lines) | ~1116 |
+| 11:30 | Edited views/timesheet-validator.html | inline fix | ~66 |
+| 11:33 | Edited public/js/timesheet-validator.js | added 5 condition(s) | ~3204 |
+| 11:33 | Edited views/timesheet-validator.html | inline fix | ~46 |
+| 11:33 | Edited public/js/timesheet-validator.js | added optional chaining | ~543 |
+| 11:37 | Session end: 24 writes across 13 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 15 reads | ~86588 tok |
+| 11:41 | Edited views/timesheet-validator.html | expanded (+53 lines) | ~1019 |
+| 11:41 | Edited views/timesheet-validator.html | 3→3 lines | ~95 |
+| 11:41 | Edited public/js/timesheet-validator.js | expanded (+19 lines) | ~394 |
+| 11:41 | Edited public/js/timesheet-validator.js | modified if() | ~261 |
+| 11:41 | Edited public/js/timesheet-validator.js | added optional chaining | ~372 |
+| 11:42 | Edited public/js/timesheet-validator.js | 13→13 lines | ~468 |
+| 11:42 | Edited public/js/timesheet-validator.js | modified dashActions() | ~250 |
+| 11:42 | Edited public/js/timesheet-validator.js | inline fix | ~43 |
+| 11:45 | Edited utils/timesheetEngine.js | 8→12 lines | ~186 |
+| 11:47 | Session end: 33 writes across 13 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 16 reads | ~99661 tok |
+| 11:57 | Edited utils/timesheetEngine.js | inline fix | ~9 |
+| 11:58 | Edited public/js/timesheet-validator.js | added 3 condition(s) | ~483 |
+| 12:03 | Session end: 35 writes across 13 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 16 reads | ~100643 tok |
+| 12:06 | Edited public/js/timesheet-validator.js | 5→10 lines | ~281 |
+| 12:08 | Edited utils/timesheetEngine.js | modified validate() | ~70 |
+| 12:10 | Session end: 37 writes across 13 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 17 reads | ~106159 tok |
+| 12:28 | Session end: 37 writes across 13 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 17 reads | ~106159 tok |
+| 12:29 | Created ../../../../../../private/tmp/claude-501/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/0bb15d75-d662-4a20-bedd-8d1dcff6176f/scratchpad/ts-design-options.html | — | ~3326 |
+| 12:31 | Session end: 38 writes across 14 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 17 reads | ~109723 tok |
+| 12:34 | Edited public/js/timesheet-validator.js | added 2 condition(s) | ~732 |
+| 12:35 | Edited public/js/timesheet-validator.js | added 1 condition(s) | ~643 |
+| 12:35 | Edited public/js/timesheet-validator.js | added 1 condition(s) | ~545 |
+| 12:35 | Edited public/js/timesheet-validator.js | modified ringSvg() | ~351 |
+| 12:35 | Edited public/js/timesheet-validator.js | inline fix | ~66 |
+| 12:36 | Edited views/timesheet-validator.html | expanded (+51 lines) | ~1512 |
+| 12:42 | Session end: 44 writes across 14 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 17 reads | ~113755 tok |
+| 12:45 | Edited routes/timesheets.js | modified toFixed() | ~232 |
+| 12:45 | Edited views/timesheet-validator.html | 4→2 lines | ~30 |
+| 12:46 | Edited public/js/timesheet-validator.js | modified map() | ~484 |
+| 12:46 | Edited public/js/timesheet-validator.js | modified esc() | ~174 |
+| 12:47 | Edited views/timesheet-validator.html | inline fix | ~14 |
+| 12:47 | Edited views/timesheet-validator.html | modified not() | ~791 |
+| 12:50 | Session end: 50 writes across 14 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 18 reads | ~121521 tok |
+| 12:52 | Edited public/js/timesheet-validator.js | modified if() | ~383 |
+| 12:52 | Edited public/js/timesheet-validator.js | modified needsPill() | ~105 |
+| 12:52 | Edited views/timesheet-validator.html | expanded (+23 lines) | ~704 |
+| 12:54 | Session end: 53 writes across 14 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 18 reads | ~122763 tok |
+| 14:31 | Edited routes/timesheets.js | added 3 condition(s) | ~753 |
+| 14:32 | Edited views/timesheet-validator.html | inline fix | ~65 |
+| 14:32 | Edited views/timesheet-validator.html | inline fix | ~75 |
+| 14:32 | Edited views/timesheet-validator.html | 3→4 lines | ~155 |
+| 14:32 | Edited views/timesheet-validator.html | expanded (+6 lines) | ~271 |
+| 14:33 | Edited public/js/timesheet-validator.js | 2→6 lines | ~131 |
+| 14:33 | Edited public/js/timesheet-validator.js | 4→7 lines | ~88 |
+| 14:33 | Edited public/js/timesheet-validator.js | 2→4 lines | ~101 |
+| 14:33 | Edited public/js/timesheet-validator.js | modified dashActions() | ~251 |
+| 14:33 | Edited public/js/timesheet-validator.js | expanded (+7 lines) | ~132 |
+| 14:36 | Session end: 63 writes across 14 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 18 reads | ~124907 tok |
+| 14:41 | Session end: 63 writes across 14 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 18 reads | ~124907 tok |
+| 14:42 | Edited public/js/timesheet-validator.js | inline fix | ~67 |
+| 14:42 | Edited public/js/timesheet-validator.js | "Download unified Excel" → "Download Standardized Tim" | ~28 |
+| 14:42 | Edited views/timesheet-validator.html | inline fix | ~33 |
+| 14:42 | Edited views/timesheet-validator.html | inline fix | ~23 |
+| 14:43 | Session end: 67 writes across 14 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 18 reads | ~125063 tok |
+| 14:49 | Created ../../../../../../private/tmp/claude-501/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/0bb15d75-d662-4a20-bedd-8d1dcff6176f/scratchpad/task-mock.html | — | ~1412 |
+| 14:51 | Session end: 68 writes across 15 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 18 reads | ~126576 tok |
+| 15:01 | Edited routes/timesheets.js | added 2 condition(s) | ~819 |
+| 15:01 | Edited routes/timesheets.js | added 1 condition(s) | ~196 |
+| 15:01 | Edited routes/timesheets.js | added 1 condition(s) | ~123 |
+| 15:01 | Edited views/timesheet-validator.html | inline fix | ~34 |
+| 15:01 | Edited public/js/timesheet-validator.js | modified approveCurrent() | ~135 |
+| 15:06 | Edited routes/timesheets.js | 5→7 lines | ~126 |
+| 15:10 | Session end: 74 writes across 15 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 18 reads | ~129136 tok |
+| 15:13 | Edited public/js/tasks.js | added 2 condition(s) | ~164 |
+| 15:14 | Edited public/js/tasks.js | modified buildTimesheetDetails() | ~676 |
+| 15:15 | Session end: 76 writes across 16 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 19 reads | ~146960 tok |
+| 13:05 | Session end: 76 writes across 16 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 19 reads | ~146960 tok |
+| 13:40 | Edited utils/timesheetEngine.js | modified if() | ~96 |
+| 13:41 | Edited utils/timesheetEngine.js | added optional chaining | ~3360 |
+| 13:41 | Edited utils/timesheetEngine.js | inline fix | ~33 |
+| 13:43 | Edited utils/timesheetEngine.js | added 5 condition(s) | ~668 |
+| 13:45 | Edited utils/timesheetEngine.js | modified extractGrid() | ~267 |
+| 13:45 | Edited utils/timesheetEngine.js | inline fix | ~133 |
+| 13:47 | Edited utils/timesheetEngine.js | added 2 condition(s) | ~158 |
+| 13:47 | Edited utils/timesheetEngine.js | added 1 condition(s) | ~350 |
+| 13:50 | Edited utils/timesheetEngine.js | added 1 condition(s) | ~344 |
+| 13:50 | Edited utils/timesheetEngine.js | days() → cap() | ~336 |
+| 13:52 | Edited public/js/timesheet-validator.js | added 2 condition(s) | ~262 |
+| 14:01 | Created ../../../../.claude/projects/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/memory/groq-key-invalid.md | — | ~213 |
+| 14:02 | Edited ../../../../.claude/projects/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/memory/MEMORY.md | inline fix | ~34 |
+| 14:02 | Session end: 89 writes across 16 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 20 reads | ~156636 tok |
+| 15:44 | Edited scripts/seed-timesheets.js | expanded (+9 lines) | ~369 |
+| 15:45 | Edited scripts/seed-timesheets.js | 4→5 lines | ~120 |
+| 15:45 | Edited data/users.json | expanded (+56 lines) | ~407 |
+| 15:45 | Edited public/js/timesheet-validator.js | 2→3 lines | ~41 |
+| 15:46 | Edited views/login.html | expanded (+16 lines) | ~316 |
+| 15:56 | Session end: 94 writes across 16 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 20 reads | ~158140 tok |
+| 15:58 | Edited views/login.html | removed 9 lines | ~20 |
+| 15:59 | Session end: 95 writes across 16 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 20 reads | ~158161 tok |
+| 16:04 | Edited utils/timesheetEngine.js | modified if() | ~387 |
+| 16:04 | Edited public/js/timesheet-validator.js | 2→3 lines | ~59 |
+| 16:05 | Edited public/js/timesheet-validator.js | 5→9 lines | ~263 |
+| 16:05 | Edited public/js/timesheet-validator.js | inline fix | ~6 |
+| 16:10 | Session end: 99 writes across 16 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 20 reads | ~158876 tok |
+| 16:17 | Edited routes/timesheets.js | 2→3 lines | ~31 |
+| 16:18 | Edited routes/timesheets.js | added 7 condition(s) | ~1958 |
+| 16:38 | Session end: 101 writes across 16 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 21 reads | ~160916 tok |
+| 16:41 | Session end: 101 writes across 16 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 21 reads | ~160916 tok |
+| 16:44 | Session end: 101 writes across 16 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 21 reads | ~160916 tok |
+| 16:53 | Edited utils/timesheetEngine.js | round() → unit() | ~583 |
+| 16:53 | Edited utils/timesheetEngine.js | 2→2 lines | ~72 |
+| 16:54 | Edited utils/timesheetEngine.js | 3→3 lines | ~39 |
+| 16:55 | Edited utils/timesheetEngine.js | modified buildReceipt() | ~162 |
+| 16:55 | Edited public/js/timesheet-validator.js | 3→3 lines | ~132 |
+| 16:55 | Edited routes/timesheets.js | inline fix | ~44 |
+| 16:58 | Edited routes/timesheets.js | added nullish coalescing | ~261 |
+| 17:06 | Session end: 108 writes across 16 files (arabicShape.js, seed-timesheets.js, users.json, timesheetEngine.js, timesheets.js) | 21 reads | ~162735 tok |
+| 17:09 | Created scripts/validate-customer-files.js | — | ~1387 |
+| 17:11 | Edited utils/timesheetEngine.js | 10→10 lines | ~400 |
+| 17:21 | Edited utils/timesheetEngine.js | 8→9 lines | ~160 |
+| 17:22 | Edited utils/timesheetEngine.js | 3→3 lines | ~100 |
+| 17:22 | Edited utils/timesheetEngine.js | added 1 condition(s) | ~522 |
+| 17:24 | Edited utils/timesheetEngine.js | 1→3 lines | ~71 |
+| 17:24 | Edited utils/timesheetEngine.js | inline fix | ~74 |
+| 17:24 | Edited utils/timesheetEngine.js | inline fix | ~126 |
+| 17:29 | Edited utils/timesheetEngine.js | 2→4 lines | ~66 |
+| 17:29 | Edited utils/timesheetEngine.js | 2→2 lines | ~79 |
+| 17:30 | Edited utils/timesheetEngine.js | modified toFixed() | ~126 |
+| 17:30 | Edited utils/timesheetEngine.js | 2→2 lines | ~49 |
+| 17:30 | Edited utils/timesheetEngine.js | inline fix | ~36 |
+| 17:30 | Edited utils/timesheetEngine.js | inline fix | ~91 |
+| 17:31 | Edited utils/timesheetEngine.js | 16→19 lines | ~332 |
+
+## Session: 2026-12-16 17:33
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+| 17:34 | Edited scripts/validate-customer-files.js | inline fix | ~24 |
+| 17:36 | Edited public/js/timesheet-validator.js | 2→6 lines | ~131 |
+| 17:36 | Edited routes/timesheets.js | added 1 condition(s) | ~288 |
+| 17:36 | Edited routes/timesheets.js | 8→8 lines | ~157 |
+| 17:36 | Edited public/js/tasks.js | modified detailField() | ~226 |
+| 17:37 | Edited public/js/tasks.js | modified td() | ~202 |
+| 17:45 | Session end: 6 writes across 4 files (validate-customer-files.js, timesheet-validator.js, timesheets.js, tasks.js) | 3 reads | ~38808 tok |
+| 17:56 | Edited utils/timesheetEngine.js | added 2 condition(s) | ~371 |
+| 17:56 | Edited public/js/timesheet-validator.js | modified cellHtml() | ~366 |
+| 17:56 | Edited public/js/timesheet-validator.js | inline fix | ~83 |
+| 17:56 | Edited public/js/timesheet-validator.js | modified trim() | ~80 |
+| 17:56 | Edited views/timesheet-validator.html | 1→3 lines | ~95 |
+| 17:57 | Edited routes/timesheets.js | added optional chaining | ~191 |
+| 17:57 | Edited routes/timesheets.js | modified markDerived() | ~85 |
+| 17:57 | Edited routes/timesheets.js | added 1 condition(s) | ~70 |
+| 17:57 | Edited public/js/timesheet-validator.js | added 1 condition(s) | ~198 |
+| 17:59 | Edited ../../../../.claude/projects/-Users-zyad-Documents-Pre-Sales-Demo-Projects-Unified-Workplace-Demo/memory/timesheet-validator-module.md | modified rules() | ~317 |
+| 18:00 | Session end: 16 writes across 7 files (validate-customer-files.js, timesheet-validator.js, timesheets.js, tasks.js, timesheetEngine.js) | 6 reads | ~62945 tok |
+
+## Session: 2026-12-23 16:46
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|

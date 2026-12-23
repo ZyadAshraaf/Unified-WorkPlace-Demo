@@ -327,7 +327,15 @@
       "Bash(sed -i '' 's/bi-columns-gap icon/bi-diagram-3-fill icon \\(flowchart = workflow\\)/' .wolf/memory.md)",
       "Bash(git commit -q -m ' *)",
       "Bash(git fetch *)",
-      "Bash(lsof -nP -iTCP -sTCP:LISTEN)"
+      "Bash(lsof -nP -iTCP -sTCP:LISTEN)",
+      "Bash(npm ls *)",
+      "Bash(lsof -ti:8899)",
+      "Bash(perl -i -pe \"s/numFmt = '0\\\\.0'/numFmt = '0.##'/g\" routes/timesheets.js)",
+      "Bash(lsof -ti:4044)",
+      "Bash(ps -o command= -p 28156)",
+      "Bash(ps -o command= -p 28160)",
+      "Bash(kill 28160)",
+      "Bash(PORT=4044 nohup node server.js)"
     ]
   }
 }
